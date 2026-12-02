@@ -1,0 +1,463 @@
+
+/* ========================================
+   SMARTCITY CONNECT - REGISTRATION PAGE
+======================================== */
+
+.rg-container {
+    max-width: 1180px;
+    grid-template-columns: 0.9fr 1.1fr;
+}
+
+.register-page .lg-breadcrumb {
+    max-width: 1180px;
+}
+
+.register-page .lg-brand-panel {
+    align-items: flex-start;
+    padding-top: 65px;
+}
+
+.rg-form-panel {
+    padding: 40px 45px;
+}
+
+.rg-form-content {
+    max-width: 480px;
+}
+
+.register-page .lg-form-group {
+    margin-bottom: 20px;
+}
+
+.register-page .lg-form-content h2 {
+    font-size: clamp(25px, 3vw, 34px);
+}
+
+/* ========================================
+   SUCCESS MESSAGE
+======================================== */
+
+.rg-success {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-bottom: 24px;
+    padding: 20px;
+    background: #ecfdf3;
+    border: 1px solid #bbf7d0;
+    border-radius: 11px;
+    color: #166534;
+}
+
+.rg-success > i {
+    margin-top: 3px;
+    font-size: 22px;
+}
+
+.rg-success strong {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 15px;
+}
+
+.rg-success p {
+    color: #166534;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.rg-success-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 15px;
+    padding: 10px 16px;
+    background: #15803d;
+    border-radius: 7px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.rg-success-link:hover {
+    background: #166534;
+    color: #ffffff;
+}
+
+/* ========================================
+   FIELD HELP
+======================================== */
+
+.rg-field-help {
+    display: block;
+    margin-top: 8px;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* ========================================
+   PASSWORD STRENGTH
+======================================== */
+
+.rg-strength {
+    margin-top: 13px;
+}
+
+.rg-strength-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.rg-strength-header strong {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.rg-strength-bars {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+}
+
+.rg-strength-bars span {
+    display: block;
+    height: 5px;
+    background: #e2e8e5;
+    border-radius: 20px;
+    transition: background 0.25s ease;
+}
+
+.rg-strength-bars span.weak {
+    background: #dc2626;
+}
+
+.rg-strength-bars span.fair {
+    background: #f59e0b;
+}
+
+.rg-strength-bars span.good {
+    background: #65a30d;
+}
+
+.rg-strength-bars span.strong {
+    background: #15803d;
+}
+
+#rgStrengthText.weak {
+    color: #dc2626;
+}
+
+#rgStrengthText.fair {
+    color: #b45309;
+}
+
+#rgStrengthText.good {
+    color: #4d7c0f;
+}
+
+#rgStrengthText.strong {
+    color: #15803d;
+}
+
+/* ========================================
+   PASSWORD REQUIREMENTS
+======================================== */
+
+.rg-password-rules {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 12px;
+    margin-top: 15px;
+    padding: 14px;
+    background: #f8faf9;
+    border: 1px solid #e2e8e5;
+    border-radius: 8px;
+}
+
+.rg-password-rules > div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.rg-password-rules i {
+    flex-shrink: 0;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.rg-password-rules > div.valid,
+.rg-password-rules > div.valid i {
+    color: #15803d;
+}
+
+/* ========================================
+   CONFIRM PASSWORD VALIDATION
+======================================== */
+
+.rg-password-match {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 10px;
+    font-size: 11px;
+}
+
+.rg-password-match.match {
+    color: #15803d;
+}
+
+.rg-password-match.mismatch {
+    color: #dc2626;
+}
+
+.register-page input.rg-valid {
+    border-color: #15803d;
+}
+
+.register-page input.rg-invalid {
+    border-color: #dc2626;
+}
+
+.register-page input.rg-invalid:focus {
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.08);
+}
+
+/* ========================================
+   TERMS AND CONDITIONS
+======================================== */
+
+.rg-terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0 10px;
+}
+
+.rg-terms input {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    accent-color: #15803d;
+    cursor: pointer;
+}
+
+.rg-terms label {
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.8;
+    cursor: pointer;
+}
+
+.rg-terms-details {
+    margin: 0 0 22px 26px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.rg-terms-details summary {
+    color: #15803d;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.rg-terms-details ul {
+    margin-top: 12px;
+    padding: 12px 12px 12px 25px;
+    background: #f5f8f6;
+    border-radius: 8px;
+    line-height: 1.9;
+    list-style: disc;
+}
+
+/* ========================================
+   CITIZEN ROLE NOTE
+======================================== */
+
+.rg-role-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 22px;
+    padding: 15px;
+    background: #f0fdf4;
+    border: 1px solid #d5eadb;
+    border-radius: 10px;
+}
+
+.rg-role-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+    background: #dcfce7;
+    border-radius: 9px;
+    color: #15803d;
+    font-size: 17px;
+}
+
+.rg-role-note strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #166534;
+    font-size: 12px;
+}
+
+.rg-role-note p {
+    color: #52745e;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   RESPONSIVE - LARGE TABLET
+======================================== */
+
+@media (max-width: 1150px) {
+
+    .rg-form-panel {
+        padding: 35px;
+    }
+
+    .register-page .lg-brand-panel {
+        padding-top: 45px;
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 992px) {
+
+    .rg-container {
+        grid-template-columns: 0.85fr 1.15fr;
+    }
+
+    .rg-form-panel {
+        padding: 28px;
+    }
+
+    .register-page .lg-brand-panel {
+        padding-top: 35px;
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE - SMALL TABLET
+======================================== */
+
+@media (max-width: 768px) {
+
+    .rg-container {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+    }
+
+    .register-page .lg-breadcrumb {
+        max-width: 560px;
+    }
+
+    .register-page .lg-brand-panel {
+        padding: 28px;
+    }
+
+    .rg-form-panel {
+        padding: 30px;
+    }
+
+    .rg-form-content {
+        max-width: none;
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    .register-page .lg-brand-panel {
+        padding: 23px 20px;
+    }
+
+    .rg-form-panel {
+        padding: 25px 20px;
+    }
+
+    .register-page .lg-form-content h2 {
+        font-size: 25px;
+    }
+
+    .register-page .lg-form-group {
+        margin-bottom: 18px;
+    }
+
+    .rg-password-rules {
+        gap: 9px;
+        padding: 11px;
+    }
+
+    .rg-password-rules > div {
+        font-size: 10px;
+    }
+
+    .rg-role-note {
+        padding: 12px;
+    }
+
+    .rg-role-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 15px;
+    }
+
+    .rg-terms label {
+        font-size: 11px;
+    }
+
+    .rg-success {
+        padding: 15px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .rg-password-rules {
+        grid-template-columns: 1fr;
+    }
+
+    .rg-form-panel {
+        padding: 22px 15px;
+    }
+
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rg-strength-bars span {
+        transition: none;
+    }
+
+}

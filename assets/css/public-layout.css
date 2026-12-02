@@ -1,0 +1,1219 @@
+/* ========================================
+   SMARTCITY CONNECT
+   COMMON PUBLIC WEBSITE DESIGN SYSTEM
+======================================== */
+
+/* ========================================
+   1. ROOT VARIABLES
+======================================== */
+
+:root {
+
+    /* Brand Colors */
+
+    --sc-primary: #15803d;
+    --sc-primary-dark: #166534;
+    --sc-primary-deep: #14532d;
+    --sc-primary-light: #eaf7ef;
+    --sc-primary-soft: #f0fdf4;
+
+    /* Background Colors */
+
+    --sc-white: #ffffff;
+    --sc-background: #f5f8f6;
+
+    /* Text Colors */
+
+    --sc-heading: #243247;
+    --sc-text: #475569;
+    --sc-muted: #64748b;
+
+    /* Border Colors */
+
+    --sc-border: #e2e8e5;
+    --sc-green-border: #d5eadb;
+
+    /* Status Colors */
+
+    --sc-success: #15803d;
+    --sc-danger: #dc2626;
+    --sc-warning: #d97706;
+    --sc-info: #2563eb;
+
+    /* Layout */
+
+    --sc-container: 1280px;
+    --sc-radius-sm: 8px;
+    --sc-radius: 12px;
+    --sc-radius-lg: 20px;
+
+    /* Shadows */
+
+    --sc-shadow-sm:
+        0 3px 12px rgba(15, 23, 42, 0.04);
+
+    --sc-shadow:
+        0 6px 25px rgba(15, 23, 42, 0.06);
+
+    --sc-shadow-lg:
+        0 15px 40px rgba(15, 23, 42, 0.09);
+
+    --sc-transition: 0.25s ease;
+}
+
+/* ========================================
+   2. GLOBAL RESET
+======================================== */
+
+body.sc-public,
+.sc-public *,
+.sc-public *::before,
+.sc-public *::after {
+    box-sizing: border-box;
+}
+
+body.sc-public {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--sc-white);
+    color: var(--sc-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.sc-public main {
+    flex: 1;
+    min-width: 0;
+}
+
+.sc-public h1,
+.sc-public h2,
+.sc-public h3,
+.sc-public h4,
+.sc-public h5,
+.sc-public h6 {
+    margin: 0;
+    color: var(--sc-heading);
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.sc-public p {
+    margin: 0;
+}
+
+.sc-public a {
+    text-decoration: none;
+}
+
+.sc-public img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.sc-public button,
+.sc-public input,
+.sc-public select,
+.sc-public textarea {
+    font: inherit;
+}
+
+.sc-public button {
+    cursor: pointer;
+}
+
+.sc-public [hidden] {
+    display: none !important;
+}
+
+.sc-public :focus-visible {
+    outline: 2px solid var(--sc-primary);
+    outline-offset: 4px;
+}
+
+.sc-public ::selection {
+    background: #bbf7d0;
+    color: #14532d;
+}
+
+/* ========================================
+   3. COMMON CONTAINERS
+======================================== */
+
+.sc-container {
+    width: 100%;
+    max-width: var(--sc-container);
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.sc-container-sm {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+/* ========================================
+   4. SECTION SPACING
+======================================== */
+
+.sc-section {
+    padding: 85px 0;
+}
+
+.sc-section-sm {
+    padding: 55px 0;
+}
+
+.sc-section-lg {
+    padding: 110px 0;
+}
+
+.sc-section-light {
+    background: var(--sc-background);
+}
+
+.sc-section-green {
+    background: var(--sc-primary-soft);
+}
+
+.sc-section-white {
+    background: var(--sc-white);
+}
+
+/* ========================================
+   5. SECTION HEADINGS
+======================================== */
+
+.sc-section-heading {
+    max-width: 720px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.sc-section-heading.sc-align-left {
+    margin-left: 0;
+    text-align: left;
+}
+
+.sc-section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding: 7px 13px;
+    background: var(--sc-primary-light);
+    border: 1px solid var(--sc-green-border);
+    border-radius: 30px;
+    color: var(--sc-primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.sc-section-heading h2 {
+    margin-bottom: 16px;
+    font-size: clamp(27px, 4vw, 38px);
+    letter-spacing: -0.8px;
+}
+
+.sc-section-heading h2 span {
+    color: var(--sc-primary);
+}
+
+.sc-section-heading p {
+    color: var(--sc-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* ========================================
+   6. COMMON BUTTONS
+======================================== */
+
+.sc-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 46px;
+    padding: 12px 22px;
+    border: 1px solid transparent;
+    border-radius: var(--sc-radius-sm);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    transition: var(--sc-transition);
+}
+
+.sc-btn-primary {
+    background: var(--sc-primary);
+    border-color: var(--sc-primary);
+    color: var(--sc-white);
+}
+
+.sc-btn-primary:hover {
+    background: var(--sc-primary-dark);
+    border-color: var(--sc-primary-dark);
+    color: var(--sc-white);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(21, 128, 61, 0.18);
+}
+
+.sc-btn-outline {
+    background: transparent;
+    border-color: var(--sc-primary);
+    color: var(--sc-primary);
+}
+
+.sc-btn-outline:hover {
+    background: var(--sc-primary-light);
+}
+
+.sc-btn-light {
+    background: var(--sc-primary-light);
+    color: var(--sc-primary);
+    border-color: var(--sc-green-border);
+}
+
+.sc-btn-light:hover {
+    background: #dcfce7;
+}
+
+.sc-btn-white {
+    background: var(--sc-white);
+    color: var(--sc-primary);
+    border-color: var(--sc-white);
+}
+
+.sc-btn-white:hover {
+    background: #dcfce7;
+    border-color: #dcfce7;
+}
+
+.sc-btn-danger {
+    background: var(--sc-danger);
+    color: var(--sc-white);
+}
+
+.sc-btn-danger:hover {
+    background: #b91c1c;
+}
+
+.sc-btn-sm {
+    min-height: 36px;
+    padding: 8px 15px;
+    font-size: 12px;
+}
+
+.sc-btn-lg {
+    min-height: 53px;
+    padding: 15px 26px;
+    font-size: 15px;
+}
+
+.sc-btn-block {
+    width: 100%;
+}
+
+.sc-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.sc-button-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* ========================================
+   7. COMMON GRID SYSTEM
+======================================== */
+
+.sc-grid {
+    display: grid;
+    gap: 25px;
+}
+
+.sc-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sc-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.sc-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.sc-grid > * {
+    min-width: 0;
+}
+
+/* ========================================
+   8. COMMON CARDS
+======================================== */
+
+.sc-card {
+    position: relative;
+    padding: 28px;
+    background: var(--sc-white);
+    border: 1px solid var(--sc-border);
+    border-radius: var(--sc-radius);
+    box-shadow: var(--sc-shadow-sm);
+    transition: var(--sc-transition);
+}
+
+.sc-card-hover:hover {
+    transform: translateY(-5px);
+    border-color: #bbdfc6;
+    box-shadow: var(--sc-shadow-lg);
+}
+
+.sc-card h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.sc-card p {
+    color: var(--sc-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.sc-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 22px;
+    background: var(--sc-primary-light);
+    border-radius: 13px;
+    color: var(--sc-primary);
+    font-size: 24px;
+}
+
+.sc-icon-blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.sc-icon-orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.sc-icon-purple {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.sc-icon-red {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.sc-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    color: var(--sc-primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sc-card-link i {
+    transition: var(--sc-transition);
+}
+
+.sc-card-link:hover i {
+    transform: translateX(4px);
+}
+
+/* ========================================
+   9. INNER PAGE HERO
+======================================== */
+
+.sc-page-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 65px 0;
+    background: linear-gradient(
+        135deg,
+        #f0fdf4,
+        #eaf7ef
+    );
+    border-bottom: 1px solid var(--sc-green-border);
+}
+
+.sc-page-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+}
+
+.sc-page-hero h1 {
+    margin: 16px 0;
+    font-size: clamp(32px, 5vw, 46px);
+    letter-spacing: -1px;
+}
+
+.sc-page-hero h1 span {
+    color: var(--sc-primary);
+}
+
+.sc-page-hero p {
+    max-width: 650px;
+    color: var(--sc-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Decorative Circles */
+
+.sc-page-hero::before,
+.sc-page-hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.sc-page-hero::before {
+    width: 350px;
+    height: 350px;
+    top: -180px;
+    right: -50px;
+    border: 45px solid rgba(21, 128, 61, 0.04);
+}
+
+.sc-page-hero::after {
+    width: 230px;
+    height: 230px;
+    bottom: -140px;
+    right: 250px;
+    background: rgba(21, 128, 61, 0.04);
+}
+
+/* ========================================
+   10. BREADCRUMB
+======================================== */
+
+.sc-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: var(--sc-muted);
+    font-size: 12px;
+}
+
+.sc-breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--sc-muted);
+}
+
+.sc-breadcrumb a:hover {
+    color: var(--sc-primary);
+}
+
+.sc-breadcrumb > i {
+    font-size: 9px;
+    color: #94a3b8;
+}
+
+.sc-breadcrumb span {
+    color: var(--sc-primary);
+    font-weight: 600;
+}
+
+/* ========================================
+   11. COMMON FORMS
+======================================== */
+
+.sc-form-group {
+    margin-bottom: 21px;
+}
+
+.sc-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--sc-heading);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sc-required {
+    color: var(--sc-danger);
+}
+
+.sc-form-control {
+    display: block;
+    width: 100%;
+    min-height: 47px;
+    padding: 12px 14px;
+    background: var(--sc-white);
+    border: 1px solid #dce4df;
+    border-radius: var(--sc-radius-sm);
+    color: var(--sc-heading);
+    font-size: 14px;
+    transition: var(--sc-transition);
+}
+
+.sc-form-control::placeholder {
+    color: #94a3b8;
+}
+
+.sc-form-control:focus {
+    outline: none;
+    border-color: var(--sc-primary);
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.09);
+}
+
+textarea.sc-form-control {
+    min-height: 120px;
+    resize: vertical;
+}
+
+select.sc-form-control {
+    cursor: pointer;
+}
+
+.sc-form-control:disabled,
+.sc-form-control[readonly] {
+    background: var(--sc-background);
+}
+
+.sc-form-help {
+    display: block;
+    margin-top: 7px;
+    color: var(--sc-muted);
+    font-size: 11px;
+}
+
+.sc-form-error {
+    display: block;
+    margin-top: 6px;
+    color: var(--sc-danger);
+    font-size: 12px;
+}
+
+.sc-form-control.is-invalid {
+    border-color: var(--sc-danger);
+}
+
+.sc-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* ========================================
+   12. INPUT WITH ICON
+======================================== */
+
+.sc-input-icon {
+    position: relative;
+}
+
+.sc-input-icon > i {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: var(--sc-muted);
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.sc-input-icon .sc-form-control {
+    padding-left: 42px;
+}
+
+/* ========================================
+   13. PASSWORD TOGGLE
+======================================== */
+
+.sc-password-field {
+    position: relative;
+}
+
+.sc-password-field .sc-form-control {
+    padding-right: 48px;
+}
+
+.sc-password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 5px;
+    color: var(--sc-muted);
+}
+
+.sc-password-toggle:hover {
+    background: var(--sc-primary-light);
+    color: var(--sc-primary);
+}
+
+/* ========================================
+   14. CHECKBOX
+======================================== */
+
+.sc-checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 13px;
+    color: var(--sc-text);
+}
+
+.sc-checkbox-group input {
+    width: 16px;
+    height: 16px;
+    margin: 4px 0 0;
+    flex-shrink: 0;
+    accent-color: var(--sc-primary);
+}
+
+.sc-checkbox-group a {
+    color: var(--sc-primary);
+    font-weight: 600;
+}
+
+/* ========================================
+   15. ALERT MESSAGES
+======================================== */
+
+.sc-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 22px;
+    padding: 15px 17px;
+    border: 1px solid transparent;
+    border-radius: var(--sc-radius-sm);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.sc-alert > i {
+    margin-top: 4px;
+    font-size: 16px;
+}
+
+.sc-alert-success {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #166534;
+}
+
+.sc-alert-error {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #b91c1c;
+}
+
+.sc-alert-warning {
+    background: #fffbeb;
+    border-color: #fde68a;
+    color: #b45309;
+}
+
+.sc-alert-info {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+    color: #1d4ed8;
+}
+
+.sc-alert-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.sc-alert-close {
+    margin-left: auto;
+    padding: 2px 5px;
+    background: transparent;
+    border: none;
+    color: inherit;
+    font-size: 15px;
+}
+
+/* ========================================
+   16. COMMON BADGES
+======================================== */
+
+.sc-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.sc-badge-green {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.sc-badge-blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.sc-badge-orange {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.sc-badge-red {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+/* ========================================
+   17. COMMON IMAGE COMPONENTS
+======================================== */
+
+.sc-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--sc-radius-lg);
+}
+
+.sc-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.sc-image-wrapper:hover img {
+    transform: scale(1.04);
+}
+
+/* ========================================
+   18. FEATURE LIST
+======================================== */
+
+.sc-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sc-feature-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--sc-text);
+    font-size: 14px;
+}
+
+.sc-feature-list li i {
+    margin-top: 5px;
+    color: var(--sc-primary);
+}
+
+/* ========================================
+   19. EMPTY STATE
+======================================== */
+
+.sc-empty-state {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.sc-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 18px;
+    background: var(--sc-primary-light);
+    border-radius: 50%;
+    color: var(--sc-primary);
+    font-size: 28px;
+}
+
+.sc-empty-state h3 {
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.sc-empty-state p {
+    margin-bottom: 18px;
+    color: var(--sc-muted);
+    font-size: 13px;
+}
+
+/* ========================================
+   20. FAQ COMPONENT
+======================================== */
+
+.sc-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.sc-faq-item {
+    overflow: hidden;
+    background: var(--sc-white);
+    border: 1px solid var(--sc-border);
+    border-radius: var(--sc-radius);
+}
+
+.sc-faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+    padding: 20px;
+    background: transparent;
+    border: none;
+    color: var(--sc-heading);
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.sc-faq-question i {
+    color: var(--sc-primary);
+    transition: var(--sc-transition);
+}
+
+.sc-faq-question:hover {
+    color: var(--sc-primary);
+}
+
+.sc-faq-item.active {
+    border-color: #bbdfc6;
+}
+
+.sc-faq-item.active .sc-faq-question {
+    color: var(--sc-primary);
+}
+
+.sc-faq-item.active .sc-faq-question i {
+    transform: rotate(180deg);
+}
+
+.sc-faq-answer {
+    padding: 0 20px 20px;
+    color: var(--sc-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* ========================================
+   21. UTILITY CLASSES
+======================================== */
+
+.sc-text-center {
+    text-align: center;
+}
+
+.sc-text-left {
+    text-align: left;
+}
+
+.sc-text-green {
+    color: var(--sc-primary);
+}
+
+.sc-text-muted {
+    color: var(--sc-muted);
+}
+
+.sc-text-white {
+    color: var(--sc-white);
+}
+
+.sc-mt-10 {
+    margin-top: 10px;
+}
+
+.sc-mt-20 {
+    margin-top: 20px;
+}
+
+.sc-mt-30 {
+    margin-top: 30px;
+}
+
+.sc-mt-40 {
+    margin-top: 40px;
+}
+
+.sc-mb-10 {
+    margin-bottom: 10px;
+}
+
+.sc-mb-20 {
+    margin-bottom: 20px;
+}
+
+.sc-mb-30 {
+    margin-bottom: 30px;
+}
+
+.sc-mb-40 {
+    margin-bottom: 40px;
+}
+
+.sc-flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sc-flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.sc-w-100 {
+    width: 100%;
+}
+
+/* ========================================
+   22. SCROLL REVEAL ANIMATIONS
+======================================== */
+
+.sc-reveal-ready [data-sc-reveal] {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity 0.65s ease,
+        transform 0.65s ease;
+}
+
+.sc-reveal-ready [data-sc-reveal="left"] {
+    transform: translateX(-25px);
+}
+
+.sc-reveal-ready [data-sc-reveal="right"] {
+    transform: translateX(25px);
+}
+
+.sc-reveal-ready [data-sc-reveal].sc-visible {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* ========================================
+   23. RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 992px) {
+
+    .sc-section {
+        padding: 65px 0;
+    }
+
+    .sc-section-lg {
+        padding: 80px 0;
+    }
+
+    .sc-grid-4,
+    .sc-grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sc-grid {
+        gap: 20px;
+    }
+
+    .sc-section-heading {
+        margin-bottom: 35px;
+    }
+
+    .sc-page-hero {
+        padding: 50px 0;
+    }
+}
+
+/* ========================================
+   24. RESPONSIVE - MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .sc-grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .sc-section {
+        padding: 55px 0;
+    }
+
+    .sc-section-sm {
+        padding: 40px 0;
+    }
+
+    .sc-section-lg {
+        padding: 65px 0;
+    }
+
+    .sc-card {
+        padding: 23px;
+    }
+
+    .sc-container,
+    .sc-container-sm {
+        padding: 0 20px;
+    }
+
+    .sc-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+/* ========================================
+   25. SMALL MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    body.sc-public {
+        font-size: 14px;
+    }
+
+    .sc-container,
+    .sc-container-sm {
+        padding: 0 16px;
+    }
+
+    .sc-section {
+        padding: 45px 0;
+    }
+
+    .sc-grid-3,
+    .sc-grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .sc-grid {
+        gap: 16px;
+    }
+
+    .sc-section-heading {
+        margin-bottom: 28px;
+    }
+
+    .sc-section-heading p {
+        font-size: 13px;
+    }
+
+    .sc-card {
+        padding: 20px;
+    }
+
+    .sc-card h3 {
+        font-size: 17px;
+    }
+
+    .sc-card p {
+        font-size: 13px;
+    }
+
+    .sc-card-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 21px;
+        margin-bottom: 17px;
+    }
+
+    .sc-btn {
+        font-size: 13px;
+        padding: 11px 17px;
+    }
+
+    .sc-button-group {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .sc-button-group .sc-btn {
+        width: 100%;
+    }
+
+    .sc-page-hero {
+        padding: 38px 0;
+    }
+
+    .sc-page-hero p {
+        font-size: 13px;
+    }
+
+    .sc-faq-question {
+        padding: 16px;
+        font-size: 13px;
+    }
+
+    .sc-faq-answer {
+        padding: 0 16px 16px;
+        font-size: 13px;
+    }
+
+    .sc-flex-between {
+        flex-wrap: wrap;
+    }
+}
+
+/* ========================================
+   26. ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sc-public *,
+    .sc-public *::before,
+    .sc-public *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .sc-reveal-ready [data-sc-reveal] {
+        opacity: 1;
+        transform: none;
+    }
+}

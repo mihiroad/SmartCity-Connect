@@ -1,0 +1,1031 @@
+/* ========================================
+   SMARTCITY CONNECT - CITIZEN LAYOUT
+======================================== */
+
+:root {
+    --ct-primary: #15803d;
+    --ct-primary-dark: #166534;
+    --ct-primary-light: #eaf7ef;
+    --ct-background: #f5f8f6;
+    --ct-white: #ffffff;
+    --ct-text: #243247;
+    --ct-muted: #64748b;
+    --ct-border: #e2e8e5;
+    --ct-danger: #dc2626;
+    --ct-sidebar-width: 260px;
+    --ct-header-height: 78px;
+    --ct-radius: 12px;
+    --ct-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+/* ========================================
+   BASE LAYOUT
+======================================== */
+
+body.citizen-body {
+    margin: 0;
+    padding: 0;
+    background: var(--ct-background);
+    color: var(--ct-text);
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.citizen-body *,
+.citizen-body *::before,
+.citizen-body *::after {
+    box-sizing: border-box;
+}
+
+.citizen-body a {
+    text-decoration: none;
+}
+
+.citizen-body button,
+.citizen-body input,
+.citizen-body select,
+.citizen-body textarea {
+    font-family: inherit;
+}
+
+.citizen-body button {
+    cursor: pointer;
+}
+
+.citizen-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.citizen-main {
+    margin-left: var(--ct-sidebar-width);
+    width: calc(100% - var(--ct-sidebar-width));
+    min-width: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.citizen-content {
+    padding: 28px;
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+}
+
+/* ========================================
+   SIDEBAR
+======================================== */
+
+.citizen-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--ct-sidebar-width);
+    height: 100vh;
+    height: 100dvh;
+    background: var(--ct-white);
+    border-right: 1px solid var(--ct-border);
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 1100;
+    transition: transform 0.3s ease;
+    scrollbar-width: thin;
+    scrollbar-color: #d4ded8 transparent;
+}
+
+.citizen-sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.citizen-sidebar::-webkit-scrollbar-thumb {
+    background: #d4ded8;
+    border-radius: 10px;
+}
+
+/* ========================================
+   SIDEBAR BRAND
+======================================== */
+
+.citizen-sidebar-brand {
+    padding: 25px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--ct-border);
+    flex-shrink: 0;
+}
+
+.citizen-brand-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.citizen-brand-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 12px;
+    background: var(--ct-primary);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.citizen-brand-text h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--ct-text);
+    line-height: 1.4;
+    letter-spacing: -0.7px;
+}
+
+.citizen-brand-text h2 span {
+    color: var(--ct-primary);
+}
+
+.citizen-brand-text p {
+    margin: 3px 0 0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    color: var(--ct-muted);
+}
+
+.citizen-sidebar-close {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--ct-muted);
+    font-size: 19px;
+    padding: 5px;
+}
+
+/* ========================================
+   SIDEBAR USER
+======================================== */
+
+.citizen-sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 20px 16px 8px;
+    padding: 13px 11px;
+    background: #f0f9f3;
+    border: 1px solid #e0f0e5;
+    border-radius: 12px;
+}
+
+.citizen-user-avatar {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    border-radius: 50%;
+    background: #d5efdf;
+    color: var(--ct-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.citizen-user-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.citizen-user-info h4 {
+    margin: 0 0 3px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ct-text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.citizen-user-info span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--ct-primary);
+    font-size: 11px;
+}
+
+.citizen-user-info span i {
+    font-size: 7px;
+}
+
+/* ========================================
+   SIDEBAR NAVIGATION
+======================================== */
+
+.citizen-sidebar-nav {
+    padding: 10px 14px;
+}
+
+.citizen-menu-label {
+    margin: 20px 10px 10px;
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.citizen-menu-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 12px 14px;
+    margin-bottom: 5px;
+    border-radius: 9px;
+    color: #536276;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+.citizen-menu-link i {
+    width: 20px;
+    text-align: center;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.citizen-menu-link:hover {
+    background: var(--ct-primary-light);
+    color: var(--ct-primary);
+}
+
+.citizen-menu-link.active {
+    background: var(--ct-primary);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(21, 128, 61, 0.16);
+}
+
+.citizen-logout-link {
+    color: var(--ct-danger);
+}
+
+.citizen-logout-link:hover {
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+/* ========================================
+   SIDEBAR BOTTOM
+======================================== */
+
+.citizen-sidebar-bottom {
+    margin-top: auto;
+    padding: 16px;
+}
+
+.citizen-help-card {
+    padding: 17px;
+    background: #edf8f0;
+    border: 1px solid #dcefe2;
+    border-radius: 12px;
+}
+
+.citizen-help-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    background: #d7efdf;
+    color: var(--ct-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.citizen-help-card h4 {
+    margin: 0 0 5px;
+    font-size: 14px;
+    color: var(--ct-primary-dark);
+}
+
+.citizen-help-card p {
+    margin: 0 0 12px;
+    color: var(--ct-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.citizen-help-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--ct-primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.citizen-help-card a:hover {
+    color: var(--ct-primary-dark);
+}
+
+.citizen-sidebar-footer {
+    text-align: center;
+    padding: 18px 0 0;
+}
+
+.citizen-sidebar-footer p {
+    margin: 0;
+    font-size: 10px;
+    color: #94a3b8;
+}
+
+.citizen-sidebar-footer span {
+    font-size: 10px;
+    color: #94a3b8;
+}
+
+/* ========================================
+   TOPBAR
+======================================== */
+
+.citizen-topbar {
+    position: sticky;
+    top: 0;
+    min-height: var(--ct-header-height);
+    background: var(--ct-white);
+    border-bottom: 1px solid var(--ct-border);
+    padding: 14px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    z-index: 1000;
+}
+
+.citizen-topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.citizen-menu-toggle {
+    display: none;
+    width: 39px;
+    height: 39px;
+    min-width: 39px;
+    border: 1px solid var(--ct-border);
+    border-radius: 9px;
+    background: #ffffff;
+    color: var(--ct-text);
+    font-size: 17px;
+    align-items: center;
+    justify-content: center;
+}
+
+.citizen-menu-toggle:hover {
+    background: var(--ct-primary-light);
+    color: var(--ct-primary);
+}
+
+.citizen-page-heading {
+    min-width: 0;
+}
+
+.citizen-page-heading h1 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--ct-text);
+    line-height: 1.4;
+}
+
+.citizen-page-heading p {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: var(--ct-muted);
+}
+
+.citizen-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    flex-shrink: 0;
+}
+
+/* ========================================
+   REPORT BUTTON
+======================================== */
+
+.citizen-header-report-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: var(--ct-primary);
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+}
+
+.citizen-header-report-btn:hover {
+    background: var(--ct-primary-dark);
+}
+
+/* ========================================
+   NOTIFICATION BUTTON
+======================================== */
+
+.citizen-notification-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--ct-border);
+    border-radius: 10px;
+    background: #ffffff;
+    color: #536276;
+    font-size: 19px;
+    transition: all 0.2s ease;
+}
+
+.citizen-notification-btn:hover {
+    background: var(--ct-primary-light);
+    color: var(--ct-primary);
+    border-color: #c9e6d3;
+}
+
+.citizen-notification-count {
+    position: absolute;
+    top: -6px;
+    right: -7px;
+    min-width: 19px;
+    height: 19px;
+    padding: 0 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ffffff;
+    border-radius: 20px;
+    background: #ef4444;
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.citizen-header-divider {
+    width: 1px;
+    height: 35px;
+    background: var(--ct-border);
+}
+
+/* ========================================
+   HEADER PROFILE
+======================================== */
+
+.citizen-header-profile {
+    position: relative;
+}
+
+.citizen-profile-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    text-align: left;
+}
+
+.citizen-header-avatar {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 50%;
+    background: #dcfce7;
+    color: var(--ct-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.citizen-header-user-info {
+    max-width: 130px;
+    min-width: 0;
+}
+
+.citizen-header-user-info h4 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ct-text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.citizen-header-user-info span {
+    color: var(--ct-muted);
+    font-size: 11px;
+}
+
+.citizen-profile-arrow {
+    font-size: 11px;
+    color: var(--ct-muted);
+    transition: transform 0.2s ease;
+}
+
+.citizen-profile-toggle[aria-expanded="true"]
+.citizen-profile-arrow {
+    transform: rotate(180deg);
+}
+
+/* ========================================
+   PROFILE DROPDOWN
+======================================== */
+
+.citizen-profile-dropdown {
+    position: absolute;
+    top: calc(100% + 16px);
+    right: 0;
+    width: 230px;
+    background: #ffffff;
+    border: 1px solid var(--ct-border);
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(15, 23, 42, 0.12);
+    padding: 8px;
+    z-index: 1200;
+    animation: citizenDropdown 0.18s ease;
+}
+
+.citizen-profile-dropdown[hidden] {
+    display: none !important;
+}
+
+@keyframes citizenDropdown {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.citizen-dropdown-heading {
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.citizen-dropdown-heading strong {
+    font-size: 13px;
+    color: var(--ct-text);
+    overflow-wrap: anywhere;
+}
+
+.citizen-dropdown-heading span {
+    font-size: 11px;
+    color: var(--ct-muted);
+}
+
+.citizen-dropdown-divider {
+    height: 1px;
+    background: var(--ct-border);
+    margin: 5px 0;
+}
+
+.citizen-profile-dropdown a {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 10px 12px;
+    border-radius: 7px;
+    font-size: 13px;
+    color: #475569;
+    transition: background 0.2s ease;
+}
+
+.citizen-profile-dropdown a i {
+    width: 17px;
+    text-align: center;
+}
+
+.citizen-profile-dropdown a:hover {
+    background: var(--ct-primary-light);
+    color: var(--ct-primary);
+}
+
+.citizen-profile-dropdown .citizen-dropdown-logout {
+    color: var(--ct-danger);
+}
+
+.citizen-profile-dropdown .citizen-dropdown-logout:hover {
+    background: #fef2f2;
+}
+
+/* ========================================
+   COMMON PAGE HEADING
+======================================== */
+
+.citizen-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.citizen-section-heading h2 {
+    margin: 0 0 5px;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--ct-text);
+}
+
+.citizen-section-heading p {
+    margin: 0;
+    color: var(--ct-muted);
+    font-size: 13px;
+}
+
+/* ========================================
+   COMMON CARDS
+======================================== */
+
+.citizen-card {
+    background: #ffffff;
+    border: 1px solid var(--ct-border);
+    border-radius: var(--ct-radius);
+    padding: 24px;
+    box-shadow: var(--ct-shadow);
+    min-width: 0;
+}
+
+.citizen-card-title {
+    margin: 0 0 18px;
+    color: var(--ct-text);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* ========================================
+   COMMON BUTTONS
+======================================== */
+
+.citizen-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 11px 17px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.citizen-btn-primary {
+    background: var(--ct-primary);
+    color: #ffffff;
+}
+
+.citizen-btn-primary:hover {
+    background: var(--ct-primary-dark);
+}
+
+.citizen-btn-outline {
+    background: #ffffff;
+    border-color: #cbd5e1;
+    color: var(--ct-text);
+}
+
+.citizen-btn-outline:hover {
+    border-color: var(--ct-primary);
+    color: var(--ct-primary);
+    background: var(--ct-primary-light);
+}
+
+/* ========================================
+   COMMON ALERTS
+======================================== */
+
+.citizen-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 17px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.citizen-alert-success {
+    background: #ecfdf3;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+}
+
+.citizen-alert-error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+}
+
+.citizen-alert-warning {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    color: #92400e;
+}
+
+/* ========================================
+   COMMON STATUS BADGES
+======================================== */
+
+.citizen-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.citizen-status.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.citizen-status.verified {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.citizen-status.assigned {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.citizen-status.in_progress {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.citizen-status.resolved {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.citizen-status.rejected {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.citizen-status.reopened {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.citizen-status.closed {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+/* ========================================
+   TABLE WRAPPER
+======================================== */
+
+.citizen-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* ========================================
+   SIDEBAR OVERLAY
+======================================== */
+
+.citizen-sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(2px);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1090;
+    transition: opacity 0.3s ease,
+                visibility 0.3s ease;
+}
+
+/* ========================================
+   KEYBOARD FOCUS
+======================================== */
+
+.citizen-body a:focus-visible,
+.citizen-body button:focus-visible {
+    outline: 3px solid #86efac;
+    outline-offset: 3px;
+}
+
+/* ========================================
+   RESPONSIVE - SMALL DESKTOP
+======================================== */
+
+@media (max-width: 1200px) {
+
+    .citizen-content {
+        padding: 22px;
+    }
+
+    .citizen-topbar {
+        padding: 14px 22px;
+    }
+
+    .citizen-topbar-right {
+        gap: 12px;
+    }
+
+    .citizen-header-user-info {
+        display: none;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 992px) {
+
+    .citizen-sidebar {
+        transform: translateX(-100%);
+        box-shadow: 10px 0 40px rgba(15, 23, 42, 0.12);
+    }
+
+    .citizen-sidebar.open {
+        transform: translateX(0);
+    }
+
+    .citizen-sidebar-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .citizen-sidebar-close {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .citizen-main {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .citizen-menu-toggle {
+        display: flex;
+    }
+
+    body.citizen-sidebar-open {
+        overflow: hidden;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    :root {
+        --ct-header-height: 66px;
+    }
+
+    .citizen-sidebar {
+        width: min(280px, 88vw);
+    }
+
+    .citizen-topbar {
+        padding: 12px 14px;
+        gap: 8px;
+    }
+
+    .citizen-topbar-left {
+        gap: 9px;
+    }
+
+    .citizen-topbar-right {
+        gap: 10px;
+    }
+
+    .citizen-page-heading h1 {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .citizen-page-heading p {
+        display: none;
+    }
+
+    .citizen-menu-toggle {
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        font-size: 15px;
+    }
+
+    .citizen-header-report-btn {
+        display: none;
+    }
+
+    .citizen-header-divider {
+        display: none;
+    }
+
+    .citizen-notification-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .citizen-header-avatar {
+        width: 35px;
+        height: 35px;
+        min-width: 35px;
+        font-size: 15px;
+    }
+
+    .citizen-profile-arrow {
+        display: none;
+    }
+
+    .citizen-profile-dropdown {
+        width: 210px;
+        top: calc(100% + 14px);
+    }
+
+    .citizen-content {
+        padding: 17px 13px;
+    }
+
+    .citizen-section-heading {
+        margin-bottom: 18px;
+    }
+
+    .citizen-section-heading h2 {
+        font-size: 21px;
+    }
+
+    .citizen-section-heading p {
+        font-size: 12px;
+    }
+
+    .citizen-card {
+        padding: 17px;
+    }
+
+    .citizen-btn {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .citizen-sidebar,
+    .citizen-sidebar-overlay,
+    .citizen-menu-link,
+    .citizen-profile-arrow,
+    .citizen-profile-dropdown {
+        transition: none;
+        animation: none;
+    }
+}

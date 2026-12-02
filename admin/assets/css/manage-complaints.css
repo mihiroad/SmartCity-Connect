@@ -1,0 +1,701 @@
+/* =========================================
+   SMARTCITY CONNECT - MANAGE COMPLAINTS
+========================================= */
+
+.mc-page {
+    min-width: 0;
+}
+
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.mc-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.mc-breadcrumb a {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.mc-breadcrumb a:hover {
+    color: #15803d;
+}
+
+.mc-breadcrumb i {
+    font-size: 9px;
+    color: #94a3b8;
+}
+
+.mc-breadcrumb span {
+    color: #15803d;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.mc-stats {
+    margin-bottom: 26px;
+}
+
+.mc-page .mc-stat-card {
+    align-items: flex-start;
+    padding: 20px;
+    gap: 13px;
+}
+
+.mc-stat-card .admin-stat-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    font-size: 19px;
+}
+
+.mc-stat-card .admin-stat-info p {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.mc-stat-card .admin-stat-info h2 {
+    font-size: 27px;
+}
+
+.mc-stat-card .admin-stat-info small {
+    display: block;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   FILTER CARD
+========================================= */
+
+.mc-page .mc-filter-card {
+    padding: 24px;
+    box-shadow: 0 3px 15px rgba(15, 23, 42, 0.03);
+}
+
+.mc-filter-heading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 20px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #e8eee9;
+}
+
+.mc-filter-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.mc-filter-heading h2 {
+    color: #243247;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.mc-filter-heading p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.mc-filter-active {
+    margin-left: auto;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #eaf7ef;
+    color: #15803d;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   FILTER GRID
+========================================= */
+
+.mc-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.mc-filter-grid .admin-form-group {
+    margin-bottom: 0;
+}
+
+.mc-search-field {
+    grid-column: 1 / -1;
+}
+
+.mc-search-input {
+    position: relative;
+}
+
+.mc-search-input > i {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.mc-search-input .admin-form-control {
+    padding-left: 40px;
+}
+
+.mc-filter-grid select {
+    cursor: pointer;
+}
+
+.mc-filter-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid #e8eee9;
+}
+
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.mc-table-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 23px;
+}
+
+.mc-table-heading h2 {
+    color: #243247;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.mc-table-heading p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.mc-record-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 13px;
+    border: 1px solid #dcefe1;
+    border-radius: 8px;
+    background: #f0fdf4;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   COMPLAINT TABLE
+========================================= */
+
+.mc-page .mc-table {
+    min-width: 1150px;
+}
+
+.mc-page .mc-table th {
+    padding: 16px 14px;
+    font-size: 11px;
+}
+
+.mc-page .mc-table td {
+    padding: 17px 14px;
+    font-size: 12px;
+}
+
+.mc-page .mc-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.mc-page .mc-table tbody tr:hover {
+    background: #f8fcf9;
+}
+
+
+/* =========================================
+   TRACKING CODE
+========================================= */
+
+.mc-tracking {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mc-tracking strong {
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.mc-tracking small {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+
+/* =========================================
+   COMPLAINT DETAILS
+========================================= */
+
+.mc-complaint-info {
+    min-width: 190px;
+    max-width: 270px;
+}
+
+.mc-complaint-info > strong {
+    display: block;
+    color: #243247;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 7px;
+    overflow-wrap: anywhere;
+}
+
+.mc-category {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 5px;
+    font-size: 10px;
+    margin-bottom: 7px;
+}
+
+.mc-complaint-info small {
+    display: block;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.mc-complaint-info small i {
+    color: #15803d;
+    margin-right: 4px;
+}
+
+
+/* =========================================
+   CITIZEN DETAILS
+========================================= */
+
+.mc-citizen {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 110px;
+}
+
+.mc-citizen-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    border-radius: 50%;
+    background: #eaf7ef;
+    color: #15803d;
+    font-size: 12px;
+}
+
+.mc-citizen span {
+    color: #475569;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   ASSIGNMENT DETAILS
+========================================= */
+
+.mc-assignment {
+    min-width: 145px;
+}
+
+.mc-assignment strong {
+    display: block;
+    color: #243247;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    overflow-wrap: anywhere;
+}
+
+.mc-assignment small {
+    display: block;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.mc-assignment small i {
+    margin-right: 4px;
+    color: #94a3b8;
+}
+
+
+/* =========================================
+   DATE
+========================================= */
+
+.mc-date {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.mc-date strong {
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.mc-date small {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   VIEW BUTTON
+========================================= */
+
+.mc-view-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 12px;
+    min-height: 34px;
+    background: #eaf7ef;
+    color: #15803d;
+    border: 1px solid #d5eadb;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.mc-view-btn:hover {
+    background: #15803d;
+    color: #ffffff;
+    border-color: #15803d;
+}
+
+
+/* =========================================
+   PAGINATION
+========================================= */
+
+.mc-pagination-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 22px;
+    border-top: 1px solid #e8eee9;
+}
+
+.mc-pagination-wrapper > p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.mc-pagination-wrapper > p strong {
+    color: #243247;
+}
+
+.mc-pagination-wrapper .admin-pagination {
+    padding: 0;
+}
+
+
+/* =========================================
+   RESPONSIVE - LAPTOP
+========================================= */
+
+@media (max-width: 1400px) {
+
+    .mc-page .mc-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 1200px) {
+
+    .mc-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 992px) {
+
+    .mc-page .mc-filter-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .mc-page .mc-stats {
+        gap: 13px;
+    }
+
+    .mc-page .mc-stat-card {
+        flex-direction: column;
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .mc-page .mc-filter-card {
+        padding: 18px;
+    }
+
+    .mc-filter-grid {
+        gap: 15px;
+    }
+
+    .mc-filter-heading h2 {
+        font-size: 15px;
+    }
+
+    .mc-table-heading {
+        padding: 18px;
+    }
+
+
+    /* Convert table into mobile cards */
+
+    .mc-page .mc-table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .mc-page .mc-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    .mc-page .mc-table tbody {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+        background: #f5f8f6;
+    }
+
+    .mc-page .mc-table tbody tr {
+        display: block;
+        min-width: 0;
+        padding: 16px;
+        background: #ffffff;
+        border: 1px solid #e2e8e5;
+        border-radius: 10px;
+    }
+
+    .mc-page .mc-table td {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 15px;
+        width: 100%;
+        padding: 12px 0;
+        border: none;
+        border-bottom: 1px solid #edf2ee;
+        text-align: right;
+        overflow-wrap: anywhere;
+    }
+
+    .mc-page .mc-table td::before {
+        content: attr(data-label);
+        flex: 0 0 95px;
+        text-align: left;
+        font-size: 11px;
+        font-weight: 600;
+        color: #64748b;
+    }
+
+    .mc-page .mc-table td > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .mc-page .mc-table td:first-child {
+        padding-top: 0;
+    }
+
+    .mc-page .mc-table td:last-child {
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+
+    .mc-complaint-info {
+        max-width: 100%;
+    }
+
+    .mc-citizen {
+        justify-content: flex-end;
+    }
+
+    .mc-page .mc-table td[data-label="Action"] {
+        display: block;
+    }
+
+    .mc-page .mc-table td[data-label="Action"]::before {
+        display: none;
+    }
+
+    .mc-view-btn {
+        width: 100%;
+        min-height: 40px;
+        font-size: 12px;
+    }
+
+    .mc-pagination-wrapper {
+        justify-content: center;
+        padding: 18px 12px;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - SMALL MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+    .mc-page .mc-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mc-page .mc-stat-card {
+        padding: 14px;
+    }
+
+    .mc-stat-card .admin-stat-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 16px;
+    }
+
+    .mc-stat-card .admin-stat-info h2 {
+        font-size: 24px;
+    }
+
+    .mc-stat-card .admin-stat-info p {
+        font-size: 11px;
+    }
+
+    .mc-filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mc-search-field {
+        grid-column: auto;
+    }
+
+    .mc-filter-actions {
+        justify-content: stretch;
+    }
+
+    .mc-filter-actions .admin-btn {
+        flex: 1;
+    }
+
+    .mc-filter-active {
+        margin-left: 0;
+    }
+
+    .mc-table-heading h2 {
+        font-size: 16px;
+    }
+
+    .mc-page .mc-table tbody {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    .mc-page .mc-table tbody tr {
+        padding: 14px;
+    }
+
+}
+
+@media (max-width: 350px) {
+
+    .mc-page .mc-stats {
+        grid-template-columns: 1fr;
+    }
+
+}

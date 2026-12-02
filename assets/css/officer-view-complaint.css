@@ -1,0 +1,1244 @@
+/* ========================================
+   SMARTCITY CONNECT - COMPLAINT DETAILS
+======================================== */
+
+/* Breadcrumb */
+
+.ovc-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.ovc-breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+}
+
+.ovc-breadcrumb a:hover {
+    color: #15803d;
+}
+
+.ovc-breadcrumb > i {
+    color: #94a3b8;
+    font-size: 9px;
+}
+
+.ovc-breadcrumb span {
+    color: #15803d;
+    font-weight: 600;
+}
+
+/* ========================================
+   PAGE HEADING
+======================================== */
+
+.ovc-page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.ovc-page-heading h2 {
+    margin: 0 0 6px;
+    color: #243247;
+    font-size: 27px;
+}
+
+.ovc-page-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* ========================================
+   COMPLAINT SUMMARY
+======================================== */
+
+.ovc-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 30px;
+    margin-bottom: 25px;
+    background: linear-gradient(
+        120deg,
+        #14532d,
+        #15803d,
+        #22a65a
+    );
+    border-radius: 14px;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.ovc-hero-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.ovc-hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 12px;
+    margin-bottom: 12px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.ovc-hero h2 {
+    margin: 0 0 15px;
+    color: #ffffff;
+    font-size: 27px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.ovc-hero-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.ovc-hero-meta span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #dcfce7;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.ovc-hero-status {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 160px;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+}
+
+.ovc-hero-status > span {
+    color: #dcfce7;
+    font-size: 11px;
+}
+
+/* ========================================
+   MAIN GRID
+======================================== */
+
+.ovc-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(280px, 330px);
+    align-items: start;
+    gap: 24px;
+}
+
+.ovc-main-column,
+.ovc-side-column {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    min-width: 0;
+}
+
+/* ========================================
+   COMMON CARD
+======================================== */
+
+.ovc-card {
+    min-width: 0;
+    padding: 23px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: var(--of-shadow);
+}
+
+.ovc-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 18px;
+    margin-bottom: 21px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.ovc-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.ovc-heading-icon.red {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.ovc-card-heading > div:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+}
+
+.ovc-card-heading h3 {
+    margin: 0 0 4px;
+    color: #243247;
+    font-size: 16px;
+}
+
+.ovc-card-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 11px;
+}
+
+/* ========================================
+   COMPLAINT PROGRESS
+======================================== */
+
+.ovc-progress-card {
+    margin-bottom: 25px;
+}
+
+.ovc-progress-steps {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 15px 0;
+}
+
+.ovc-step {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 7px;
+}
+
+.ovc-step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 23px;
+    left: 50%;
+    width: 100%;
+    height: 3px;
+    background: #e2e8e5;
+}
+
+.ovc-step.completed::after {
+    background: #15803d;
+}
+
+.ovc-step-icon {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 5px;
+    background: #f1f5f9;
+    color: #94a3b8;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.ovc-step.completed .ovc-step-icon {
+    background: #15803d;
+    color: #ffffff;
+}
+
+.ovc-step.current .ovc-step-icon {
+    background: #dcfce7;
+    color: #15803d;
+    border: 3px solid #15803d;
+}
+
+.ovc-step strong {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.ovc-step small {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.ovc-step.completed strong,
+.ovc-step.current strong {
+    color: #15803d;
+}
+
+.ovc-step.current small {
+    color: #15803d;
+    font-weight: 600;
+}
+
+.ovc-progress-message {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.ovc-progress-message.rejected {
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.ovc-progress-message.reopened {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.ovc-progress-message.closed {
+    background: #f0fdf4;
+    color: #166534;
+}
+
+/* ========================================
+   COMPLAINT DETAILS
+======================================== */
+
+.ovc-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 18px;
+}
+
+.ovc-detail {
+    min-width: 0;
+}
+
+.ovc-detail label {
+    display: block;
+    margin-bottom: 7px;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.ovc-detail p {
+    margin: 0;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.ovc-detail .ovc-tracking {
+    color: #15803d;
+    font-weight: 700;
+}
+
+.ovc-full {
+    grid-column: 1 / -1;
+}
+
+/* Problem Description */
+
+.ovc-description-box {
+    padding: 18px;
+    margin-top: 24px;
+    background: #f8faf9;
+    border: 1px solid #e2e8e5;
+    border-radius: 9px;
+}
+
+.ovc-description-box h4 {
+    margin: 0 0 10px;
+    color: #334155;
+    font-size: 13px;
+}
+
+.ovc-description-box p {
+    margin: 0;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   LOCATION - NO MAP
+======================================== */
+
+.ovc-address-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px;
+    margin-bottom: 23px;
+    background: #f0fdf4;
+    border: 1px solid #d5eadb;
+    border-radius: 9px;
+}
+
+.ovc-address-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    background: #dcfce7;
+    color: #15803d;
+    border-radius: 9px;
+    font-size: 19px;
+}
+
+.ovc-address-box > div:last-child {
+    min-width: 0;
+}
+
+.ovc-address-box h4 {
+    margin: 0 0 6px;
+    color: #166534;
+    font-size: 12px;
+}
+
+.ovc-address-box p {
+    margin: 0;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   PHOTO EVIDENCE
+======================================== */
+
+.ovc-photo-count {
+    padding: 6px 10px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.ovc-image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.ovc-image-item {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 3;
+    background: #f1f5f9;
+    border: 1px solid #e2e8e5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.ovc-image-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.ovc-image-item:hover img {
+    transform: scale(1.06);
+}
+
+.ovc-image-overlay {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 12px;
+    background: rgba(15, 23, 42, 0.7);
+    color: #ffffff;
+    font-size: 11px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.ovc-image-item:hover .ovc-image-overlay,
+.ovc-image-item:focus-visible .ovc-image-overlay {
+    opacity: 1;
+}
+
+.ovc-image-number {
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    background: rgba(15, 23, 42, 0.65);
+    color: #ffffff;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+.ovc-image-note {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 15px 0 0;
+    color: #64748b;
+    font-size: 11px;
+}
+
+/* Empty State */
+
+.ovc-empty {
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.ovc-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    background: #f1f5f9;
+    color: #94a3b8;
+    border-radius: 50%;
+    font-size: 26px;
+}
+
+.ovc-empty h4 {
+    margin: 0 0 6px;
+    color: #334155;
+    font-size: 15px;
+}
+
+.ovc-empty p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ========================================
+   COMPLAINT HISTORY TIMELINE
+======================================== */
+
+.ovc-timeline {
+    position: relative;
+}
+
+.ovc-timeline-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding-bottom: 24px;
+}
+
+.ovc-timeline-item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    bottom: -10px;
+    left: 17px;
+    width: 2px;
+    background: #dce8df;
+}
+
+.ovc-timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.ovc-timeline-icon {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    background: #eaf7ef;
+    color: #15803d;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.ovc-timeline-icon.initial {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.ovc-timeline-content {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    background: #f8faf9;
+    border: 1px solid #e2e8e5;
+    border-radius: 9px;
+}
+
+.ovc-timeline-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.ovc-timeline-top h4 {
+    margin: 0;
+    color: #334155;
+    font-size: 13px;
+}
+
+.ovc-timeline-top > span {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.ovc-status-transition {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.ovc-status-transition > i {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.ovc-timeline-content p {
+    margin: 0 0 10px;
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.ovc-timeline-content small {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #64748b;
+    font-size: 10px;
+}
+
+/* ========================================
+   CITIZEN INFORMATION
+======================================== */
+
+.ovc-citizen-profile {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px;
+    margin-bottom: 20px;
+    background: #f5f8f6;
+    border: 1px solid #e2e8e5;
+    border-radius: 9px;
+}
+
+.ovc-citizen-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    background: #dcfce7;
+    color: #15803d;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.ovc-citizen-profile > div:last-child {
+    min-width: 0;
+}
+
+.ovc-citizen-profile h4 {
+    margin: 0 0 4px;
+    color: #334155;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.ovc-citizen-profile span {
+    color: #15803d;
+    font-size: 11px;
+}
+
+.ovc-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 18px;
+}
+
+.ovc-contact-item:last-child {
+    margin-bottom: 0;
+}
+
+.ovc-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.ovc-contact-item > div:last-child {
+    min-width: 0;
+}
+
+.ovc-contact-item label {
+    display: block;
+    margin-bottom: 4px;
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.ovc-contact-item p {
+    margin: 0;
+    color: #334155;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   UPDATE COMPLAINT
+======================================== */
+
+.ovc-current-status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 13px;
+    margin-bottom: 22px;
+    background: #f5f8f6;
+    border: 1px solid #e2e8e5;
+    border-radius: 8px;
+}
+
+.ovc-current-status > span:first-child {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.ovc-required {
+    color: #dc2626;
+}
+
+.ovc-update-card textarea {
+    min-height: 135px;
+    line-height: 1.7;
+}
+
+.ovc-textarea-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 7px;
+}
+
+.ovc-textarea-footer small {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.ovc-textarea-footer small.limit {
+    color: #dc2626;
+}
+
+.ovc-notify-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 13px;
+    margin-bottom: 18px;
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+}
+
+.ovc-notify-info i {
+    margin-top: 3px;
+    color: #2563eb;
+    font-size: 14px;
+}
+
+.ovc-notify-info p {
+    margin: 0;
+    color: #475569;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.ovc-submit-btn {
+    width: 100%;
+    min-height: 44px;
+}
+
+/* Locked Complaint */
+
+.ovc-locked {
+    padding: 15px 5px;
+    text-align: center;
+}
+
+.ovc-locked-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 50%;
+    font-size: 26px;
+}
+
+.ovc-locked h4 {
+    margin: 0 0 8px;
+    color: #334155;
+    font-size: 14px;
+}
+
+.ovc-locked p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   RESOLUTION DETAILS
+======================================== */
+
+.ovc-resolution-box {
+    padding: 16px;
+    background: #f0fdf4;
+    border: 1px solid #d5eadb;
+    border-radius: 9px;
+}
+
+.ovc-resolution-box h4 {
+    margin: 0 0 10px;
+    color: #166534;
+    font-size: 13px;
+}
+
+.ovc-resolution-box p {
+    margin: 0;
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.ovc-resolution-date {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding-top: 12px;
+    margin-top: 13px;
+    border-top: 1px solid #d5eadb;
+    color: #15803d;
+    font-size: 11px;
+}
+
+.ovc-rejection-box {
+    padding: 15px;
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   OFFICER GUIDELINES
+======================================== */
+
+.ovc-guidelines {
+    padding: 20px;
+    background: linear-gradient(
+        135deg,
+        #f0fdf4,
+        #eaf7ef
+    );
+    border: 1px solid #d5eadb;
+    border-radius: 12px;
+}
+
+.ovc-guidelines-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 17px;
+    color: #15803d;
+}
+
+.ovc-guidelines-heading h3 {
+    margin: 0;
+    color: #166534;
+    font-size: 14px;
+}
+
+.ovc-guideline-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-bottom: 13px;
+}
+
+.ovc-guideline-item:last-child {
+    margin-bottom: 0;
+}
+
+.ovc-guideline-item i {
+    margin-top: 4px;
+    color: #15803d;
+    font-size: 11px;
+}
+
+.ovc-guideline-item span {
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1300px) {
+
+    .ovc-grid {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(260px, 300px);
+        gap: 18px;
+    }
+
+    .ovc-card {
+        padding: 19px;
+    }
+
+    .ovc-image-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1150px) {
+
+    .ovc-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ovc-side-column {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 18px;
+    }
+
+    .ovc-image-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+
+    .ovc-page-heading h2 {
+        font-size: 23px;
+    }
+
+    .ovc-hero {
+        padding: 24px;
+    }
+
+    .ovc-hero h2 {
+        font-size: 23px;
+    }
+
+    .ovc-side-column {
+        grid-template-columns: 1fr;
+    }
+
+    .ovc-step strong {
+        font-size: 11px;
+    }
+
+    .ovc-step small {
+        font-size: 9px;
+    }
+
+    .ovc-image-overlay {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .ovc-breadcrumb {
+        font-size: 10px;
+        gap: 7px;
+    }
+
+    .ovc-page-heading {
+        margin-bottom: 20px;
+    }
+
+    .ovc-page-heading h2 {
+        font-size: 21px;
+    }
+
+    .ovc-page-heading p {
+        font-size: 12px;
+    }
+
+    .ovc-hero {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 17px;
+        padding: 21px 17px;
+        border-radius: 11px;
+    }
+
+    .ovc-hero h2 {
+        font-size: 21px;
+    }
+
+    .ovc-hero-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 9px;
+    }
+
+    .ovc-hero-meta span {
+        font-size: 11px;
+    }
+
+    .ovc-hero-status {
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+        min-width: 0;
+        padding: 12px;
+    }
+
+    .ovc-hero-status > span {
+        width: 100%;
+    }
+
+    .ovc-card {
+        padding: 16px;
+    }
+
+    .ovc-card-heading {
+        gap: 10px;
+        padding-bottom: 15px;
+        margin-bottom: 18px;
+    }
+
+    .ovc-card-heading h3 {
+        font-size: 14px;
+    }
+
+    .ovc-card-heading p {
+        font-size: 10px;
+    }
+
+    .ovc-heading-icon {
+        width: 37px;
+        height: 37px;
+        min-width: 37px;
+        font-size: 16px;
+    }
+
+    /* Vertical Progress */
+
+    .ovc-progress-steps {
+        grid-template-columns: 1fr;
+        gap: 0;
+        padding: 0;
+    }
+
+    .ovc-step {
+        display: grid;
+        grid-template-columns: 45px minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        align-items: center;
+        gap: 2px 12px;
+        padding-bottom: 20px;
+        text-align: left;
+    }
+
+    .ovc-step:last-child {
+        padding-bottom: 0;
+    }
+
+    .ovc-step-icon {
+        grid-row: 1 / 3;
+        width: 43px;
+        height: 43px;
+        margin: 0;
+        font-size: 15px;
+    }
+
+    .ovc-step:not(:last-child)::after {
+        top: 20px;
+        bottom: -15px;
+        left: 20px;
+        width: 3px;
+        height: auto;
+    }
+
+    .ovc-step strong {
+        align-self: end;
+        font-size: 12px;
+    }
+
+    .ovc-step small {
+        align-self: start;
+        font-size: 10px;
+    }
+
+    .ovc-details-grid {
+        gap: 18px 12px;
+    }
+
+    .ovc-detail p {
+        font-size: 12px;
+    }
+
+    .ovc-detail label {
+        font-size: 10px;
+    }
+
+    .ovc-description-box {
+        padding: 14px;
+    }
+
+    .ovc-description-box p {
+        font-size: 12px;
+    }
+
+    .ovc-address-box {
+        padding: 13px;
+        gap: 10px;
+    }
+
+    .ovc-address-box p {
+        font-size: 12px;
+    }
+
+    .ovc-image-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .ovc-image-overlay {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    .ovc-timeline-item {
+        gap: 8px;
+    }
+
+    .ovc-timeline-content {
+        padding: 12px;
+    }
+
+    .ovc-timeline-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .ovc-timeline-content p {
+        font-size: 11px;
+    }
+
+    .ovc-status-transition {
+        gap: 5px;
+    }
+
+    .ovc-status-transition .officer-status {
+        padding: 4px 7px;
+        font-size: 9px;
+    }
+
+    .ovc-main-column,
+    .ovc-side-column {
+        gap: 16px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .ovc-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ovc-image-grid {
+        grid-template-columns: 1fr;
+    }
+}

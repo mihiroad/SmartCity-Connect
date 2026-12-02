@@ -1,0 +1,620 @@
+/* =========================================
+   SMARTCITY CONNECT
+   ADD & EDIT OFFICER
+========================================= */
+
+.of-page {
+    min-width: 0;
+}
+
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.of-page .welcome-section {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 0;
+    margin-bottom: 26px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.of-page .welcome-section h1,
+.of-page .welcome-section h2 {
+    color: #243247;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.of-page .welcome-section p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.of-page .back-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 10px 16px;
+    margin-bottom: 15px;
+    background: #ffffff;
+    color: #475569;
+    border: 1px solid #e2e8e5;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.of-page .back-link:hover {
+    background: #eaf7ef;
+    color: #15803d;
+    border-color: #15803d;
+}
+
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.of-page .officer-form-card {
+    width: 100%;
+    max-width: 1050px;
+    padding: 30px;
+    margin: 0 auto 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+}
+
+
+/* =========================================
+   FORM HEADING
+========================================= */
+
+.of-page .officer-form-heading {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding-bottom: 24px;
+    margin-bottom: 27px;
+    border-bottom: 1px solid #e8eee9;
+}
+
+.of-page .officer-form-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    min-width: 58px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 13px;
+    font-size: 24px;
+}
+
+.of-page .officer-form-heading h2 {
+    color: #243247;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.of-page .officer-form-heading p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   FORM SECTIONS
+========================================= */
+
+.of-page .officer-section-title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 14px;
+    margin-top: 27px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e8eee9;
+    color: #243247;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.of-page .officer-section-title i {
+    color: #15803d;
+    font-size: 15px;
+}
+
+.of-page .officer-optional {
+    padding: 4px 9px;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.of-page .officer-form {
+    width: 100%;
+}
+
+.of-page .officer-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 23px;
+    margin-bottom: 20px;
+}
+
+.of-page .officer-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.of-page .officer-form-group label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.of-page .officer-form-group label span {
+    color: #dc2626;
+}
+
+
+/* =========================================
+   FORM INPUTS
+========================================= */
+
+.of-page .officer-form-group input,
+.of-page .officer-form-group select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 47px;
+    padding: 12px 14px;
+    background: #ffffff;
+    border: 1px solid #dce5df;
+    border-radius: 8px;
+    outline: none;
+    color: #243247;
+    font-family: inherit;
+    font-size: 13px;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.of-page .officer-form-group input::placeholder {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.of-page .officer-form-group input:hover,
+.of-page .officer-form-group select:hover {
+    border-color: #94a3b8;
+}
+
+.of-page .officer-form-group input:focus,
+.of-page .officer-form-group select:focus {
+    border-color: #15803d;
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.09);
+}
+
+.of-page .officer-form-group input[readonly],
+.of-page .officer-form-group input:disabled,
+.of-page .officer-form-group select:disabled {
+    background: #f5f8f6;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+.of-page .officer-form-group select {
+    cursor: pointer;
+}
+
+.of-page .officer-form-group small {
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   DEPARTMENT HELP
+========================================= */
+
+.of-page .department-help {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.of-page .department-help i {
+    color: #15803d;
+    margin-top: 3px;
+}
+
+
+/* =========================================
+   PASSWORD FIELDS
+========================================= */
+
+.of-page .officer-password-wrapper,
+.of-page .of-password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.of-page .officer-password-wrapper input,
+.of-page .of-password-wrapper input {
+    padding-right: 48px;
+}
+
+.of-page .officer-password-toggle,
+.of-page .of-password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    color: #64748b;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.of-page .officer-password-toggle:hover,
+.of-page .of-password-toggle:hover {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.of-page .officer-password-note {
+    margin-bottom: 20px;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   PASSWORD STRENGTH
+========================================= */
+
+.of-password-strength {
+    margin-top: 3px;
+}
+
+.of-strength-track {
+    width: 100%;
+    height: 5px;
+    background: #e8eee9;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 7px;
+}
+
+.of-strength-fill {
+    width: 0;
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.25s ease,
+                background 0.25s ease;
+}
+
+.of-strength-text {
+    font-size: 11px;
+    color: #64748b;
+}
+
+.of-password-match {
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.of-password-match.valid {
+    color: #15803d;
+}
+
+.of-password-match.invalid {
+    color: #dc2626;
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.of-page .officer-error-box {
+    padding: 17px 20px;
+    margin-bottom: 24px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-left: 4px solid #dc2626;
+    border-radius: 8px;
+    color: #b91c1c;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.of-page .officer-error-box ul {
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+.of-page .officer-error-box li {
+    margin-bottom: 4px;
+}
+
+
+/* =========================================
+   DEPARTMENT WARNING
+========================================= */
+
+.of-page .department-warning {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: #fffbeb;
+    color: #92400e;
+    border: 1px solid #fde68a;
+    border-radius: 9px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.of-page .department-warning i {
+    margin-top: 3px;
+    font-size: 16px;
+    color: #d97706;
+}
+
+
+/* =========================================
+   DEPARTMENT TRANSFER INFORMATION
+========================================= */
+
+.of-page .officer-transfer-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 17px;
+    margin: 20px 0;
+    background: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #dbeafe;
+    border-radius: 9px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.of-page .officer-transfer-info i {
+    margin-top: 3px;
+    color: #2563eb;
+    font-size: 16px;
+}
+
+
+/* =========================================
+   FORM ACTIONS
+========================================= */
+
+.of-page .officer-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 24px;
+    margin-top: 27px;
+    border-top: 1px solid #e8eee9;
+}
+
+.of-page .department-cancel-officer,
+.of-page .department-create-officer {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 12px 22px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.of-page .department-cancel-officer {
+    background: #ffffff;
+    color: #475569;
+    border-color: #dce5df;
+}
+
+.of-page .department-cancel-officer:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+}
+
+.of-page .department-create-officer {
+    background: #15803d;
+    color: #ffffff;
+    border-color: #15803d;
+}
+
+.of-page .department-create-officer:hover {
+    background: #166534;
+    border-color: #166534;
+}
+
+.of-page .department-create-officer:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.of-page button:focus-visible,
+.of-page a:focus-visible {
+    outline: 3px solid #86efac;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 992px) {
+
+    .of-page .officer-form-card {
+        padding: 24px;
+    }
+
+    .of-page .officer-form-grid {
+        gap: 20px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .of-page .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 20px;
+    }
+
+    .of-page .welcome-section h1,
+    .of-page .welcome-section h2 {
+        font-size: 23px;
+    }
+
+    .of-page .officer-form-card {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .of-page .officer-form-grid {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+
+    .of-page .officer-form-heading {
+        gap: 12px;
+        padding-bottom: 20px;
+        margin-bottom: 22px;
+    }
+
+    .of-page .officer-form-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 20px;
+    }
+
+    .of-page .officer-form-heading h2 {
+        font-size: 18px;
+    }
+
+    .of-page .officer-form-heading p {
+        font-size: 12px;
+    }
+
+    .of-page .officer-section-title {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .of-page .officer-form-card {
+        padding: 16px;
+    }
+
+    .of-page .officer-form-actions {
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+
+    .of-page .department-cancel-officer,
+    .of-page .department-create-officer {
+        width: 100%;
+    }
+
+    .of-page .officer-form-group input,
+    .of-page .officer-form-group select {
+        min-height: 46px;
+        font-size: 16px;
+    }
+
+    .of-page .officer-error-box {
+        padding: 14px;
+    }
+
+    .of-page .department-warning,
+    .of-page .officer-transfer-info {
+        padding: 13px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .of-page *,
+    .of-page *::before,
+    .of-page *::after {
+        transition: none !important;
+    }
+
+}

@@ -1,0 +1,281 @@
+
+/* =================================
+   SMARTCITY CONNECT - NAVBAR
+================================= */
+
+.main-header {
+    width: 100%;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #e8eee9;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.main-navbar {
+    max-width: 1250px;
+    min-height: 76px;
+    margin: auto;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #123524;
+    font-size: 21px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.brand-logo strong,
+.footer-logo strong {
+    color: #16834B;
+}
+
+.brand-icon {
+    font-size: 27px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #16834B;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-login,
+.nav-dashboard {
+    color: #16834B;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 17px;
+    border: 1px solid #16834B;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.nav-login:hover,
+.nav-dashboard:hover {
+    background: #f0faf3;
+}
+
+.nav-register {
+    background: #16834B;
+    color: #ffffff;
+    padding: 11px 19px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-register:hover {
+    background: #116b3d;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 7px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: #123524;
+    margin: 6px 0;
+    transition: 0.3s;
+}
+
+
+/* =================================
+   SMARTCITY CONNECT - FOOTER
+================================= */
+
+.main-footer {
+    background: #123524;
+    color: #ffffff;
+    padding: 65px 8% 0;
+}
+
+.footer-container {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 45px;
+    padding-bottom: 45px;
+}
+
+.footer-logo {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.footer-about p {
+    color: #c0d1c6;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 330px;
+}
+
+.footer-container h3 {
+    font-size: 16px;
+    margin-bottom: 22px;
+    color: #ffffff;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.footer-links a,
+.footer-contact a {
+    color: #c0d1c6;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #55d68a;
+    padding-left: 4px;
+}
+
+.footer-contact p {
+    color: #c0d1c6;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    max-width: 1250px;
+    margin: auto;
+    padding: 23px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    color: #b8c9bd;
+    font-size: 13px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .main-navbar {
+        min-height: 70px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        padding: 25px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+        border-top: 1px solid #edf0ed;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.07);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .nav-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav-actions a {
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .main-navbar {
+        padding: 0 18px;
+    }
+
+    .brand-logo {
+        font-size: 18px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .main-footer {
+        padding: 45px 7% 0;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}

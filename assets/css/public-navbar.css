@@ -1,0 +1,496 @@
+/* ========================================
+   SMARTCITY CONNECT - PUBLIC NAVBAR
+======================================== */
+
+.sc-header,
+.sc-header * {
+    box-sizing: border-box;
+}
+
+.sc-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8e5;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    font-family: Arial, sans-serif;
+}
+
+.sc-header a {
+    text-decoration: none;
+}
+
+/* ========================================
+   TOP INFORMATION BAR
+======================================== */
+
+.sc-topbar {
+    background: #14532d;
+    color: #ffffff;
+}
+
+.sc-topbar-container {
+    max-width: 1280px;
+    min-height: 35px;
+    margin: 0 auto;
+    padding: 7px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.sc-topbar-left,
+.sc-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.sc-topbar i {
+    color: #bbf7d0;
+    font-size: 12px;
+}
+
+/* ========================================
+   MAIN NAVBAR
+======================================== */
+
+.sc-navbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    max-width: 1280px;
+    min-height: 82px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+/* ========================================
+   BRAND LOGO
+======================================== */
+
+.sc-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+}
+
+.sc-brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 47px;
+    height: 47px;
+    background: linear-gradient(
+        135deg,
+        #15803d,
+        #166534
+    );
+    color: #ffffff;
+    border-radius: 11px;
+    font-size: 23px;
+    box-shadow: 0 4px 12px rgba(21, 128, 61, 0.15);
+}
+
+.sc-brand-text h2 {
+    margin: 0 0 4px;
+    color: #243247;
+    font-size: 21px;
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -0.6px;
+    white-space: nowrap;
+}
+
+.sc-brand-text h2 span {
+    color: #15803d;
+}
+
+.sc-brand-text small {
+    display: block;
+    color: #64748b;
+    font-size: 10px;
+    letter-spacing: 0.2px;
+}
+
+/* ========================================
+   NAVIGATION LINKS
+======================================== */
+
+.sc-nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 35px;
+}
+
+.sc-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.sc-nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 29px 0;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.sc-nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 18px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #15803d;
+    border-radius: 5px;
+    transition: width 0.25s ease;
+}
+
+.sc-nav-link:hover,
+.sc-nav-link.active {
+    color: #15803d;
+}
+
+.sc-nav-link:hover::after,
+.sc-nav-link.active::after {
+    width: 100%;
+}
+
+/* ========================================
+   NAVIGATION BUTTONS
+======================================== */
+
+.sc-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sc-nav-login,
+.sc-nav-primary,
+.sc-nav-logout {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 43px;
+    padding: 11px 17px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.25s ease;
+}
+
+.sc-nav-login {
+    color: #15803d;
+    background: #ffffff;
+    border-color: #15803d;
+}
+
+.sc-nav-login:hover {
+    background: #eaf7ef;
+}
+
+.sc-nav-primary {
+    color: #ffffff;
+    background: #15803d;
+    border-color: #15803d;
+}
+
+.sc-nav-primary:hover {
+    background: #166534;
+    border-color: #166534;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(21, 128, 61, 0.18);
+}
+
+.sc-nav-logout {
+    color: #dc2626;
+    background: #ffffff;
+    border-color: #fecaca;
+}
+
+.sc-nav-logout:hover {
+    background: #fef2f2;
+}
+
+.sc-nav-actions i {
+    font-size: 12px;
+}
+
+/* ========================================
+   MOBILE MENU BUTTON
+======================================== */
+
+.sc-menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    background: #eaf7ef;
+    color: #15803d;
+    border: 1px solid #d5eadb;
+    border-radius: 9px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.sc-menu-toggle:hover {
+    background: #dcfce7;
+}
+
+.sc-header a:focus-visible,
+.sc-menu-toggle:focus-visible {
+    outline: 2px solid #15803d;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1150px) {
+
+    .sc-navbar {
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .sc-nav-menu {
+        gap: 22px;
+    }
+
+    .sc-nav-links {
+        gap: 20px;
+    }
+
+    .sc-brand-text h2 {
+        font-size: 19px;
+    }
+
+    .sc-nav-link {
+        font-size: 13px;
+    }
+
+    .sc-nav-actions {
+        gap: 8px;
+    }
+
+    .sc-nav-login,
+    .sc-nav-primary,
+    .sc-nav-logout {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+}
+
+/* ========================================
+   MOBILE NAVIGATION
+======================================== */
+
+@media (max-width: 992px) {
+
+    .sc-navbar {
+        min-height: 74px;
+    }
+
+    .sc-menu-toggle {
+        display: flex;
+    }
+
+    .sc-nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 20px;
+        max-height: calc(100dvh - 110px);
+        overflow-y: auto;
+        background: #ffffff;
+        border-top: 1px solid #e2e8e5;
+        box-shadow: 0 12px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .sc-nav-menu.open {
+        display: flex;
+        animation: scMenuOpen 0.2s ease;
+    }
+
+    .sc-nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+    }
+
+    .sc-nav-link {
+        padding: 13px 15px;
+        border-radius: 7px;
+        font-size: 14px;
+    }
+
+    .sc-nav-link::after {
+        display: none;
+    }
+
+    .sc-nav-link:hover,
+    .sc-nav-link.active {
+        background: #eaf7ef;
+        color: #15803d;
+    }
+
+    .sc-nav-actions {
+        padding-top: 17px;
+        border-top: 1px solid #e2e8e5;
+    }
+
+    .sc-nav-actions a {
+        flex: 1;
+        min-height: 45px;
+        font-size: 13px;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    .sc-topbar-container {
+        justify-content: center;
+        min-height: 30px;
+        padding: 6px 12px;
+    }
+
+    .sc-topbar-left {
+        font-size: 10px;
+    }
+
+    .sc-topbar-right {
+        display: none;
+    }
+
+    .sc-navbar {
+        min-height: 70px;
+        padding: 0 15px;
+        gap: 12px;
+    }
+
+    .sc-brand {
+        gap: 8px;
+    }
+
+    .sc-brand-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+        border-radius: 9px;
+    }
+
+    .sc-brand-text h2 {
+        font-size: 17px;
+    }
+
+    .sc-brand-text small {
+        font-size: 8px;
+    }
+
+    .sc-menu-toggle {
+        width: 37px;
+        height: 37px;
+        font-size: 17px;
+    }
+
+    .sc-nav-menu {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .sc-brand-text h2 {
+        font-size: 15px;
+    }
+
+    .sc-brand-text small {
+        display: none;
+    }
+
+    .sc-nav-actions {
+        flex-direction: column;
+    }
+
+    .sc-nav-actions a {
+        width: 100%;
+    }
+}
+
+/* ========================================
+   MENU ANIMATION
+======================================== */
+
+@keyframes scMenuOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(-7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sc-header *,
+    .sc-header *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Additional Navigation Link */
+
+@media (min-width: 993px) {
+
+    .sc-nav-links {
+        gap: 20px;
+    }
+}
+
+@media (min-width: 993px) and (max-width: 1150px) {
+
+    .sc-nav-links {
+        gap: 12px;
+    }
+
+    .sc-nav-link {
+        font-size: 12px;
+    }
+}

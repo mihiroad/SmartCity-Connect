@@ -1,0 +1,811 @@
+/* ========================================
+   SMARTCITY CONNECT - OFFICER COMPLAINTS
+======================================== */
+
+/* Breadcrumb */
+
+.oc-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.oc-breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+}
+
+.oc-breadcrumb a:hover {
+    color: #15803d;
+}
+
+.oc-breadcrumb > i {
+    color: #94a3b8;
+    font-size: 9px;
+}
+
+.oc-breadcrumb span {
+    color: #15803d;
+    font-weight: 600;
+}
+
+/* ========================================
+   PAGE HEADING
+======================================== */
+
+.oc-page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 27px;
+}
+
+.oc-page-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 11px;
+    margin-bottom: 10px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+.oc-page-heading h2 {
+    margin: 0 0 7px;
+    color: #243247;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.oc-page-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* ========================================
+   STATISTICS CARDS
+======================================== */
+
+.oc-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 26px;
+}
+
+.oc-stat-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    min-width: 0;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: var(--of-shadow);
+    transition: 0.2s ease;
+}
+
+.oc-stat-card:hover {
+    transform: translateY(-3px);
+    border-color: #cce3d3;
+}
+
+.oc-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 47px;
+    height: 47px;
+    min-width: 47px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.oc-stat-icon.green {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.oc-stat-icon.orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.oc-stat-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.oc-stat-icon.teal {
+    background: #ccfbf1;
+    color: #0f766e;
+}
+
+.oc-stat-info {
+    min-width: 0;
+}
+
+.oc-stat-info p {
+    margin: 0 0 5px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.oc-stat-info h3 {
+    margin: 0 0 5px;
+    color: #243247;
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+.oc-stat-info small {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+/* ========================================
+   COMMON PAGE CARD
+======================================== */
+
+.oc-card {
+    min-width: 0;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: var(--of-shadow);
+}
+
+.oc-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 21px 23px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.oc-card-header h3 {
+    margin: 0 0 5px;
+    color: #243247;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.oc-card-header h3 i {
+    margin-right: 7px;
+    color: #15803d;
+}
+
+.oc-card-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ========================================
+   FILTER SECTION
+======================================== */
+
+.oc-filter-form {
+    padding: 23px;
+}
+
+.oc-filter-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.6fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        auto;
+    align-items: end;
+    gap: 14px;
+}
+
+.oc-form-group {
+    min-width: 0;
+}
+
+.oc-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.oc-form-group input,
+.oc-form-group select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 43px;
+    padding: 10px 12px;
+    background: #ffffff;
+    border: 1px solid #dce5df;
+    border-radius: 8px;
+    outline: none;
+    color: #334155;
+    font-size: 12px;
+    transition: 0.2s ease;
+}
+
+.oc-form-group input:focus,
+.oc-form-group select:focus {
+    border-color: #15803d;
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.08);
+}
+
+.oc-form-group input::placeholder {
+    color: #94a3b8;
+}
+
+/* Search Input */
+
+.oc-search-input {
+    position: relative;
+}
+
+.oc-search-input i {
+    position: absolute;
+    top: 50%;
+    left: 13px;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 13px;
+    pointer-events: none;
+}
+
+.oc-search-input input {
+    padding-left: 35px;
+}
+
+.oc-filter-action button {
+    width: 100%;
+    min-height: 43px;
+    white-space: nowrap;
+}
+
+.oc-clear-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.oc-clear-link:hover {
+    color: #15803d;
+}
+
+/* ========================================
+   RESULT COUNT
+======================================== */
+
+.oc-result-count {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* ========================================
+   COMPLAINTS TABLE
+======================================== */
+
+.oc-complaints-card {
+    overflow: hidden;
+}
+
+.oc-table {
+    min-width: 920px;
+}
+
+.oc-table th {
+    padding: 15px 17px;
+    font-size: 11px;
+}
+
+.oc-table td {
+    padding: 17px;
+    vertical-align: middle;
+}
+
+.oc-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.oc-tracking-code {
+    color: #15803d;
+    font-size: 11px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* Complaint Information */
+
+.oc-complaint-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 140px;
+    max-width: 230px;
+}
+
+.oc-complaint-info strong {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.oc-category {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #15803d;
+    font-size: 10px;
+}
+
+.oc-complaint-info small {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+/* Citizen Information */
+
+.oc-citizen-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.oc-citizen-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.oc-citizen-info span {
+    color: #475569;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* Reported Date */
+
+.oc-date {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.oc-date strong {
+    color: #475569;
+    font-size: 11px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.oc-date small {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+/* View Button */
+
+.oc-view-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background: #eaf7ef;
+    color: #15803d;
+    border: 1px solid #d5eadb;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.oc-view-btn:hover {
+    background: #15803d;
+    border-color: #15803d;
+    color: #ffffff;
+}
+
+/* ========================================
+   PAGINATION
+======================================== */
+
+.oc-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 19px 23px;
+    border-top: 1px solid #edf1ee;
+}
+
+.oc-pagination-info {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.oc-pagination-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.oc-pagination-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    height: 34px;
+    padding: 0 8px;
+    background: #ffffff;
+    color: #64748b;
+    border: 1px solid #e2e8e5;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.oc-pagination-links a:hover {
+    background: #eaf7ef;
+    color: #15803d;
+    border-color: #cce3d3;
+}
+
+.oc-pagination-links a.active {
+    background: #15803d;
+    color: #ffffff;
+    border-color: #15803d;
+}
+
+/* ========================================
+   INFORMATION CARD
+======================================== */
+
+.oc-information-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 20px;
+    background: #f0fdf4;
+    border: 1px solid #d5eadb;
+    border-radius: 10px;
+}
+
+.oc-information-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    background: #dcfce7;
+    color: #15803d;
+    border-radius: 9px;
+    font-size: 19px;
+}
+
+.oc-information-card h4 {
+    margin: 0 0 6px;
+    color: #166534;
+    font-size: 13px;
+}
+
+.oc-information-card p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1400px) {
+
+    .oc-stats-grid {
+        gap: 14px;
+    }
+
+    .oc-stat-card {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .oc-stat-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 17px;
+    }
+
+    .oc-filter-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .oc-filter-action {
+        grid-column: 1 / -1;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .oc-filter-action button {
+        width: auto;
+    }
+}
+
+@media (max-width: 1150px) {
+
+    .oc-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .oc-stat-card {
+        padding: 20px;
+    }
+
+    .oc-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+
+    .oc-page-heading h2 {
+        font-size: 23px;
+    }
+
+    .oc-card-header {
+        padding: 18px;
+    }
+
+    .oc-filter-form {
+        padding: 18px;
+    }
+
+    /* Mobile Complaint Cards */
+
+    .oc-table {
+        min-width: 0;
+    }
+
+    .oc-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+
+    .oc-table,
+    .oc-table tbody,
+    .oc-table tr,
+    .oc-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .oc-table tbody {
+        padding: 13px;
+    }
+
+    .oc-table tr {
+        padding: 10px 15px;
+        margin-bottom: 13px;
+        background: #ffffff;
+        border: 1px solid #e2e8e5;
+        border-radius: 10px;
+    }
+
+    .oc-table tr:last-child {
+        margin-bottom: 0;
+    }
+
+    .oc-table td {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        padding: 12px 0;
+        text-align: right;
+        font-size: 12px;
+    }
+
+    .oc-table td::before {
+        content: attr(data-label);
+        flex-shrink: 0;
+        color: #64748b;
+        font-size: 11px;
+        font-weight: 600;
+        text-align: left;
+    }
+
+    .oc-table td:last-child {
+        border-bottom: none;
+    }
+
+    .oc-table tbody tr:last-child td {
+        border-bottom: 1px solid #edf1ee;
+    }
+
+    .oc-table tbody tr:last-child td:last-child {
+        border-bottom: none;
+    }
+
+    .oc-complaint-info {
+        align-items: flex-end;
+        min-width: 0;
+        max-width: 65%;
+    }
+
+    .oc-citizen-info {
+        max-width: 65%;
+    }
+
+    .oc-category {
+        justify-content: flex-end;
+        flex-wrap: wrap;
+    }
+
+    .oc-pagination {
+        justify-content: center;
+        padding: 18px;
+    }
+
+    .oc-pagination-info {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .oc-breadcrumb {
+        margin-bottom: 17px;
+        font-size: 11px;
+    }
+
+    .oc-page-heading {
+        margin-bottom: 20px;
+    }
+
+    .oc-page-heading h2 {
+        font-size: 21px;
+    }
+
+    .oc-page-heading p {
+        font-size: 12px;
+    }
+
+    .oc-stats-grid {
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .oc-stat-card {
+        flex-direction: column;
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .oc-stat-info h3 {
+        font-size: 25px;
+    }
+
+    .oc-stat-info p {
+        font-size: 11px;
+    }
+
+    .oc-stat-info small {
+        font-size: 10px;
+    }
+
+    .oc-card-header {
+        padding: 16px;
+    }
+
+    .oc-card-header h3 {
+        font-size: 14px;
+    }
+
+    .oc-card-header p {
+        font-size: 11px;
+    }
+
+    .oc-filter-form {
+        padding: 16px;
+    }
+
+    .oc-filter-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .oc-filter-action button {
+        width: 100%;
+    }
+
+    .oc-form-group input,
+    .oc-form-group select {
+        font-size: 16px;
+    }
+
+    .oc-table tbody {
+        padding: 10px;
+    }
+
+    .oc-table tr {
+        padding: 9px 12px;
+    }
+
+    .oc-table td {
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .oc-table td::before {
+        font-size: 10px;
+    }
+
+    .oc-complaint-info strong {
+        font-size: 12px;
+    }
+
+    .oc-citizen-avatar {
+        display: none;
+    }
+
+    .oc-information-card {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .oc-information-card p {
+        font-size: 11px;
+    }
+}

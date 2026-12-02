@@ -1,0 +1,919 @@
+
+/* ========================================
+   SMARTCITY CONNECT - LOGIN PAGE
+======================================== */
+
+.login-page {
+    background: #f5f8f6;
+}
+
+.login-page [hidden] {
+    display: none !important;
+}
+
+.lg-section {
+    padding: 35px 0 65px;
+}
+
+/* ========================================
+   BREADCRUMB
+======================================== */
+
+.lg-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 1100px;
+    margin: 0 auto 25px;
+    font-size: 12px;
+}
+
+.lg-breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    text-decoration: none;
+}
+
+.lg-breadcrumb a:hover {
+    color: #15803d;
+}
+
+.lg-breadcrumb > i {
+    color: #94a3b8;
+    font-size: 9px;
+}
+
+.lg-breadcrumb span {
+    color: #15803d;
+    font-weight: 600;
+}
+
+/* ========================================
+   MAIN LOGIN CONTAINER
+======================================== */
+
+.lg-container {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    max-width: 1100px;
+    margin: auto;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(15, 23, 42, 0.07);
+}
+
+/* ========================================
+   LEFT BRAND PANEL
+======================================== */
+
+.lg-brand-panel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    min-width: 0;
+    padding: 45px;
+    background: linear-gradient(
+        145deg,
+        #14532d 0%,
+        #166534 55%,
+        #15803d 100%
+    );
+}
+
+.lg-decoration {
+    position: absolute;
+    border: 45px solid rgba(255, 255, 255, 0.045);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.lg-circle-one {
+    width: 350px;
+    height: 350px;
+    top: -150px;
+    right: -140px;
+}
+
+.lg-circle-two {
+    width: 300px;
+    height: 300px;
+    bottom: -160px;
+    left: -100px;
+}
+
+.lg-brand-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+
+.lg-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 40px;
+}
+
+.lg-brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 13px;
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.lg-brand h3 {
+    margin-bottom: 4px;
+    color: #ffffff;
+    font-size: 19px;
+}
+
+.lg-brand small {
+    color: #bbf7d0;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.lg-brand-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 20px;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 30px;
+    color: #dcfce7;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.lg-brand-content h1 {
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-size: clamp(30px, 3.5vw, 43px);
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+
+.lg-brand-content h1 span {
+    display: block;
+    color: #86efac;
+}
+
+.lg-brand-content .lg-brand-description {
+    color: #dcfce7;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* ========================================
+   BRAND FEATURES
+======================================== */
+
+.lg-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 28px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.lg-feature {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.lg-feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    color: #86efac;
+    font-size: 17px;
+}
+
+.lg-feature h4 {
+    margin-bottom: 5px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.lg-feature p {
+    color: #bbf7d0;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   CITY ILLUSTRATION
+======================================== */
+
+.lg-city-illustration {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 35px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.23);
+}
+
+.lg-city-illustration i:nth-child(1),
+.lg-city-illustration i:nth-child(6) {
+    font-size: 30px;
+}
+
+.lg-city-illustration i:nth-child(2) {
+    font-size: 65px;
+}
+
+.lg-city-illustration i:nth-child(3) {
+    font-size: 45px;
+}
+
+.lg-city-illustration i:nth-child(4) {
+    font-size: 75px;
+}
+
+.lg-city-illustration i:nth-child(5) {
+    font-size: 50px;
+}
+
+.lg-brand-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+    color: #bbf7d0;
+    font-size: 11px;
+}
+
+/* ========================================
+   RIGHT FORM PANEL
+======================================== */
+
+.lg-form-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 45px;
+    background: #ffffff;
+}
+
+.lg-form-content {
+    width: 100%;
+    max-width: 440px;
+}
+
+.lg-login-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    margin-bottom: 22px;
+    background: #eaf7ef;
+    border: 1px solid #d5eadb;
+    border-radius: 15px;
+    color: #15803d;
+    font-size: 26px;
+}
+
+.lg-form-label {
+    display: block;
+    margin-bottom: 9px;
+    color: #15803d;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.lg-form-content h2 {
+    margin-bottom: 12px;
+    color: #243247;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.3;
+}
+
+.lg-form-description {
+    margin-bottom: 30px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   ERROR MESSAGE
+======================================== */
+
+.lg-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-bottom: 23px;
+    padding: 15px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 9px;
+    color: #b91c1c;
+}
+
+.lg-error > i {
+    margin-top: 3px;
+    font-size: 18px;
+}
+
+.lg-error strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.lg-error p {
+    color: #b91c1c;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   FORM FIELDS
+======================================== */
+
+.lg-form-group {
+    margin-bottom: 24px;
+}
+
+.lg-form-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.lg-form-group label span {
+    color: #dc2626;
+}
+
+.lg-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.lg-input-icon {
+    position: absolute;
+    left: 16px;
+    color: #94a3b8;
+    font-size: 15px;
+    pointer-events: none;
+}
+
+.lg-input-wrapper input {
+    width: 100%;
+    min-height: 51px;
+    padding: 14px 45px;
+    background: #ffffff;
+    border: 1px solid #dce5df;
+    border-radius: 9px;
+    outline: none;
+    color: #243247;
+    font: inherit;
+    font-size: 13px;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.lg-input-wrapper input::placeholder {
+    color: #94a3b8;
+}
+
+.lg-input-wrapper input:focus {
+    border-color: #15803d;
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.08);
+}
+
+.lg-input-wrapper:focus-within .lg-input-icon {
+    color: #15803d;
+}
+
+/* ========================================
+   SHOW / HIDE PASSWORD
+======================================== */
+
+.lg-password-toggle {
+    position: absolute;
+    right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    background: transparent;
+    border: none;
+    border-radius: 7px;
+    color: #64748b;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.lg-password-toggle:hover {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+/* Caps Lock Warning */
+
+.lg-caps-warning {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 10px;
+    color: #b45309;
+    font-size: 11px;
+}
+
+/* ========================================
+   LOGIN BUTTON
+======================================== */
+
+.lg-submit-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    width: 100%;
+    min-height: 51px;
+    padding: 14px 20px;
+    background: #15803d;
+    border: none;
+    border-radius: 9px;
+    color: #ffffff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.lg-submit-btn:hover:not(:disabled) {
+    background: #166534;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(21, 128, 61, 0.18);
+}
+
+.lg-submit-btn:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.lg-submit-arrow {
+    margin-left: 5px;
+    font-size: 12px;
+}
+
+/* ========================================
+   REGISTER LINK
+======================================== */
+
+.lg-register-link {
+    margin-top: 24px;
+    color: #64748b;
+    font-size: 13px;
+    text-align: center;
+}
+
+.lg-register-link a {
+    margin-left: 4px;
+    color: #15803d;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.lg-register-link a:hover {
+    color: #14532d;
+    text-decoration: underline;
+}
+
+/* ========================================
+   DIVIDER
+======================================== */
+
+.lg-divider {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 28px 0 22px;
+}
+
+.lg-divider span {
+    flex: 1;
+    height: 1px;
+    background: #e2e8e5;
+}
+
+.lg-divider small {
+    color: #94a3b8;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    white-space: nowrap;
+}
+
+/* ========================================
+   USER ROLE CARDS
+======================================== */
+
+.lg-role-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.lg-role-card {
+    padding: 16px 10px;
+    background: #f8faf9;
+    border: 1px solid #e2e8e5;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.lg-role-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    margin: 0 auto 10px;
+    border-radius: 9px;
+    font-size: 17px;
+}
+
+.lg-role-icon.citizen {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.lg-role-icon.officer {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.lg-role-icon.admin {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.lg-role-card strong {
+    color: #334155;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.lg-role-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 17px;
+    padding: 13px;
+    background: #f0fdf4;
+    border: 1px solid #d5eadb;
+    border-radius: 8px;
+    color: #166534;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.lg-role-note i {
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+
+/* ========================================
+   HELP LINK
+======================================== */
+
+.lg-help {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 25px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.lg-help > i {
+    color: #15803d;
+}
+
+.lg-help a {
+    color: #15803d;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.lg-help a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   BOTTOM NOTE
+======================================== */
+
+.lg-bottom-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 25px;
+    color: #64748b;
+    font-size: 11px;
+    text-align: center;
+}
+
+.lg-bottom-note i {
+    color: #15803d;
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.login-page button:focus-visible,
+.login-page a:focus-visible {
+    outline: 2px solid #15803d;
+    outline-offset: 3px;
+}
+
+/* ========================================
+   RESPONSIVE - LARGE TABLET
+======================================== */
+
+@media (max-width: 1150px) {
+
+    .lg-brand-panel,
+    .lg-form-panel {
+        padding: 35px;
+    }
+
+    .lg-city-illustration {
+        gap: 8px;
+    }
+
+    .lg-city-illustration i:nth-child(4) {
+        font-size: 60px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 992px) {
+
+    .lg-container {
+        grid-template-columns: 0.9fr 1.1fr;
+    }
+
+    .lg-brand-panel,
+    .lg-form-panel {
+        padding: 28px;
+    }
+
+    .lg-brand-content h1 {
+        font-size: 30px;
+    }
+
+    .lg-brand h3 {
+        font-size: 16px;
+    }
+
+    .lg-brand small {
+        font-size: 8px;
+    }
+
+    .lg-city-illustration {
+        display: none;
+    }
+
+    .lg-brand-footer {
+        justify-content: flex-start;
+        margin-top: 30px;
+    }
+
+    .lg-form-content h2 {
+        font-size: 29px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - SMALL TABLET
+======================================== */
+
+@media (max-width: 768px) {
+
+    .lg-container {
+        grid-template-columns: 1fr;
+        max-width: 540px;
+    }
+
+    .lg-breadcrumb {
+        max-width: 540px;
+    }
+
+    .lg-brand-panel {
+        padding: 28px;
+    }
+
+    .lg-brand {
+        margin-bottom: 23px;
+    }
+
+    .lg-brand-content h1 {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
+
+    .lg-brand-content h1 span {
+        display: inline;
+    }
+
+    .lg-brand-label {
+        margin-bottom: 14px;
+    }
+
+    .lg-feature-list,
+    .lg-brand-footer {
+        display: none;
+    }
+
+    .lg-form-panel {
+        padding: 32px;
+    }
+
+    .lg-form-content {
+        max-width: none;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    .lg-section {
+        padding: 22px 0 35px;
+    }
+
+    .lg-breadcrumb {
+        margin-bottom: 18px;
+        font-size: 11px;
+    }
+
+    .lg-container {
+        border-radius: 15px;
+    }
+
+    .lg-brand-panel {
+        padding: 23px 20px;
+    }
+
+    .lg-brand-icon {
+        width: 43px;
+        height: 43px;
+        font-size: 20px;
+    }
+
+    .lg-brand {
+        margin-bottom: 18px;
+    }
+
+    .lg-brand-label {
+        font-size: 8px;
+    }
+
+    .lg-brand-content h1 {
+        font-size: 25px;
+        letter-spacing: -0.5px;
+    }
+
+    .lg-brand-content .lg-brand-description {
+        font-size: 12px;
+    }
+
+    .lg-form-panel {
+        padding: 25px 20px;
+    }
+
+    .lg-login-icon {
+        width: 49px;
+        height: 49px;
+        margin-bottom: 18px;
+        font-size: 21px;
+    }
+
+    .lg-form-content h2 {
+        font-size: 27px;
+    }
+
+    .lg-form-description {
+        margin-bottom: 23px;
+        font-size: 12px;
+    }
+
+    .lg-form-group {
+        margin-bottom: 20px;
+    }
+
+    .lg-input-wrapper input {
+        min-height: 48px;
+        font-size: 16px;
+    }
+
+    .lg-submit-btn {
+        min-height: 48px;
+        font-size: 13px;
+    }
+
+    .lg-register-link {
+        font-size: 12px;
+        line-height: 1.9;
+    }
+
+    .lg-role-grid {
+        gap: 8px;
+    }
+
+    .lg-role-card {
+        padding: 13px 7px;
+    }
+
+    .lg-role-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 14px;
+    }
+
+    .lg-role-card strong {
+        font-size: 11px;
+    }
+
+    .lg-divider {
+        gap: 8px;
+    }
+
+    .lg-divider small {
+        font-size: 8px;
+    }
+
+    .lg-bottom-note {
+        font-size: 10px;
+    }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .lg-submit-btn,
+    .lg-input-wrapper input {
+        transition: none;
+    }
+
+    .lg-submit-btn:hover:not(:disabled) {
+        transform: none;
+    }
+}

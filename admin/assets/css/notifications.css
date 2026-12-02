@@ -1,0 +1,806 @@
+/* =========================================
+   SMARTCITY CONNECT - ADMIN NOTIFICATIONS
+========================================= */
+
+.nt-container {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.nt-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.nt-label {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 10px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.nt-heading h1 {
+    color: #243247;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.nt-heading p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   MARK ALL AS READ BUTTON
+========================================= */
+
+.nt-mark-all {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 43px;
+    padding: 12px 18px;
+    background: #15803d;
+    color: #ffffff;
+    border: 1px solid #15803d;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.nt-mark-all:hover {
+    background: #166534;
+}
+
+
+/* =========================================
+   STATISTIC CARDS
+========================================= */
+
+.nt-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.nt-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(15, 23, 42, 0.03);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.nt-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.nt-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.nt-stat-icon.green {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.nt-stat-icon.orange {
+    background: #fff7ed;
+    color: #d97706;
+}
+
+.nt-stat-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.nt-stat-card p {
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.nt-stat-card h2 {
+    color: #243247;
+    font-size: 29px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+
+/* =========================================
+   NOTIFICATION CARD
+========================================= */
+
+.nt-card {
+    min-width: 0;
+    padding: 24px;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(15, 23, 42, 0.03);
+}
+
+.nt-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e8eee9;
+}
+
+.nt-card-header h3 {
+    color: #243247;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   NOTIFICATION FILTER TABS
+========================================= */
+
+.nt-tabs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 5px;
+    background: #f5f8f6;
+    border: 1px solid #e2e8e5;
+    border-radius: 9px;
+}
+
+.nt-tabs a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 15px;
+    color: #64748b;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+.nt-tabs a:hover {
+    color: #15803d;
+    background: #eaf7ef;
+}
+
+.nt-tabs a.active {
+    background: #15803d;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   NOTIFICATION ITEMS
+========================================= */
+
+.nt-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    min-width: 0;
+    padding: 20px;
+    margin-bottom: 14px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 10px;
+    transition: background 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.nt-item:last-child {
+    margin-bottom: 0;
+}
+
+.nt-item:hover {
+    background: #f8fcf9;
+    border-color: #b8dbc3;
+}
+
+.nt-item.unread {
+    background: #f0fdf4;
+    border-color: #cce7d4;
+    border-left: 4px solid #15803d;
+}
+
+.nt-item.unread:hover {
+    background: #eaf7ef;
+}
+
+
+/* NOTIFICATION ICON */
+
+.nt-item-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 11px;
+    font-size: 19px;
+}
+
+.nt-item.unread .nt-item-icon {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+
+/* NOTIFICATION CONTENT */
+
+.nt-item-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-item-title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.nt-item-title h4 {
+    color: #243247;
+    font-size: 14px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.nt-item-content p {
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.nt-new {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 9px;
+    background: #dcfce7;
+    color: #15803d;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.nt-new::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: #15803d;
+    border-radius: 50%;
+}
+
+
+/* =========================================
+   TRACKING CODE
+========================================= */
+
+.nt-tracking {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 10px;
+    margin: 0 8px 10px 0;
+    background: #eaf7ef;
+    color: #15803d;
+    border: 1px solid #d5eadb;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* DATE AND TIME */
+
+.nt-date {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.nt-date i {
+    color: #94a3b8;
+}
+
+
+/* =========================================
+   MARK INDIVIDUAL AS READ
+========================================= */
+
+.nt-read-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 37px;
+    height: 37px;
+    min-width: 37px;
+    background: #ffffff;
+    color: #15803d;
+    border: 1px solid #cce7d4;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+.nt-read-btn:hover {
+    background: #15803d;
+    border-color: #15803d;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   VIEW COMPLAINT BUTTON
+========================================= */
+
+.nt-view-btn,
+.nt-view-complaint {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 13px;
+    margin-top: 10px;
+    background: #ffffff;
+    color: #15803d;
+    border: 1px solid #d5eadb;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+.nt-view-btn:hover,
+.nt-view-complaint:hover {
+    background: #15803d;
+    color: #ffffff;
+}
+
+.nt-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+/* =========================================
+   SUCCESS AND ERROR MESSAGES
+========================================= */
+
+.nt-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 17px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.nt-alert.success,
+.nt-alert-success {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #166534;
+}
+
+.nt-alert.error,
+.nt-alert-error {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #b91c1c;
+}
+
+
+/* =========================================
+   EMPTY NOTIFICATION STATE
+========================================= */
+
+.nt-empty {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.nt-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 22px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 50%;
+    font-size: 32px;
+}
+
+.nt-empty h3 {
+    color: #243247;
+    font-size: 19px;
+    margin-bottom: 9px;
+}
+
+.nt-empty p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   PAGINATION
+========================================= */
+
+.nt-pagination-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 24px;
+}
+
+.nt-pagination-wrapper p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.nt-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 20px;
+}
+
+.nt-pagination a,
+.nt-pagination button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 36px;
+    padding: 0 10px;
+    background: #ffffff;
+    color: #475569;
+    border: 1px solid #e2e8e5;
+    border-radius: 7px;
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nt-pagination a:hover,
+.nt-pagination button:hover {
+    color: #15803d;
+    border-color: #15803d;
+}
+
+.nt-pagination a.active,
+.nt-pagination button.active {
+    background: #15803d;
+    border-color: #15803d;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.nt-mark-all:focus-visible,
+.nt-read-btn:focus-visible,
+.nt-tabs a:focus-visible,
+.nt-view-btn:focus-visible,
+.nt-view-complaint:focus-visible,
+.nt-pagination a:focus-visible {
+    outline: 3px solid #86efac;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVE - LAPTOP
+========================================= */
+
+@media (max-width: 1250px) {
+
+    .nt-stat-card {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .nt-stat-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 18px;
+    }
+
+    .nt-stat-card h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 992px) {
+
+    .nt-container {
+        padding: 20px;
+    }
+
+    .nt-stats {
+        gap: 14px;
+    }
+
+    .nt-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .nt-container {
+        padding: 15px;
+    }
+
+    .nt-heading {
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .nt-heading h1 {
+        font-size: 24px;
+    }
+
+    .nt-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .nt-stat-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .nt-stat-card p {
+        font-size: 11px;
+    }
+
+    .nt-stat-card h2 {
+        font-size: 24px;
+    }
+
+    .nt-card {
+        padding: 16px;
+    }
+
+    .nt-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nt-tabs {
+        width: 100%;
+    }
+
+    .nt-tabs a {
+        flex: 1;
+        padding: 9px 10px;
+    }
+
+    .nt-item {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .nt-item-icon {
+        width: 39px;
+        height: 39px;
+        min-width: 39px;
+        font-size: 16px;
+    }
+
+    .nt-item-content p {
+        font-size: 12px;
+    }
+
+    .nt-pagination-wrapper {
+        justify-content: center;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+    .nt-container {
+        padding: 12px;
+    }
+
+    .nt-heading > form {
+        width: 100%;
+    }
+
+    .nt-mark-all {
+        width: 100%;
+    }
+
+    .nt-stat-card {
+        padding: 12px;
+    }
+
+    .nt-stat-icon {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        font-size: 16px;
+    }
+
+    .nt-stat-card p {
+        font-size: 10px;
+    }
+
+    .nt-stat-card h2 {
+        font-size: 22px;
+    }
+
+    .nt-card {
+        padding: 12px;
+    }
+
+    .nt-item {
+        flex-wrap: wrap;
+        padding: 13px;
+        gap: 10px;
+    }
+
+    .nt-item-icon {
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        font-size: 14px;
+    }
+
+    .nt-item-title h4 {
+        font-size: 13px;
+    }
+
+    .nt-item-content {
+        flex-basis: calc(100% - 44px);
+    }
+
+    .nt-item > form {
+        margin-left: auto;
+    }
+
+    .nt-read-btn {
+        width: 33px;
+        height: 33px;
+        min-width: 33px;
+    }
+
+    .nt-empty {
+        padding: 40px 15px;
+    }
+
+}
+
+@media (max-width: 350px) {
+
+    .nt-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .nt-stat-card {
+        flex-direction: row;
+        align-items: center;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nt-stat-card,
+    .nt-item,
+    .nt-mark-all,
+    .nt-read-btn,
+    .nt-tabs a {
+        transition: none;
+    }
+
+    .nt-stat-card:hover {
+        transform: none;
+    }
+
+}

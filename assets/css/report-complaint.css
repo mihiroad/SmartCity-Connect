@@ -1,0 +1,854 @@
+/* ========================================
+   SMARTCITY CONNECT - REPORT COMPLAINT
+======================================== */
+
+/* Breadcrumb */
+
+.rc-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.rc-breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #15803d;
+    font-weight: 600;
+}
+
+.rc-breadcrumb > i {
+    font-size: 9px;
+    color: #94a3b8;
+}
+
+/* Page Heading */
+
+.rc-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.rc-heading h2 {
+    margin: 0 0 5px;
+    color: #243247;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.rc-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* ========================================
+   MAIN LAYOUT
+======================================== */
+
+.rc-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 290px;
+    align-items: start;
+    gap: 23px;
+}
+
+.rc-form {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    min-width: 0;
+}
+
+.rc-card {
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 13px;
+    box-shadow: var(--ct-shadow);
+    min-width: 0;
+}
+
+/* Card Header */
+
+.rc-card-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 21px 24px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.rc-section-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.rc-card-header h3 {
+    margin: 0 0 4px;
+    color: #243247;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.rc-card-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.rc-step {
+    margin-left: auto;
+    color: #a9c8b4;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.rc-card-body {
+    padding: 24px;
+}
+
+/* ========================================
+   FORM FIELDS
+======================================== */
+
+.rc-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 18px;
+}
+
+.rc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.rc-full {
+    grid-column: 1 / -1;
+}
+
+.rc-field label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.rc-field label span {
+    color: #dc2626;
+}
+
+.rc-field input,
+.rc-field select,
+.rc-field textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 13px;
+    border: 1px solid #dce5df;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.rc-field input::placeholder,
+.rc-field textarea::placeholder {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.rc-field input:focus,
+.rc-field select:focus,
+.rc-field textarea:focus {
+    border-color: #15803d;
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.09);
+}
+
+.rc-field select {
+    min-height: 44px;
+    cursor: pointer;
+}
+
+.rc-field textarea {
+    min-height: 145px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.rc-field-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.rc-field-bottom small {
+    color: #64748b;
+    font-size: 11px;
+}
+
+/* ========================================
+   IMAGE UPLOAD
+======================================== */
+
+.rc-upload-zone {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 18px;
+    background: #f8fcf9;
+    border: 2px dashed #c5ddcd;
+    border-radius: 11px;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.rc-upload-zone:hover,
+.rc-upload-zone.drag-active,
+.rc-upload-zone:focus-within {
+    background: #edf9f1;
+    border-color: #15803d;
+}
+
+.rc-upload-icon {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #e1f3e7;
+    color: #15803d;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.rc-upload-zone h4 {
+    margin: 0 0 5px;
+    color: #334155;
+    font-size: 14px;
+}
+
+.rc-upload-zone p {
+    margin: 0 0 15px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.rc-upload-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 15px;
+    border: 1px solid #c6e2d0;
+    background: #ffffff;
+    color: #15803d;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.rc-upload-zone small {
+    margin-top: 13px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.rc-upload-zone input[type="file"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    overflow: hidden;
+}
+
+/* Image Preview */
+
+.rc-image-preview {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.rc-image-preview:not(:empty) {
+    margin-top: 18px;
+}
+
+.rc-preview-item {
+    position: relative;
+    border: 1px solid #e2e8e5;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.rc-preview-item img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    display: block;
+}
+
+.rc-preview-name {
+    display: block;
+    padding: 8px;
+    font-size: 10px;
+    color: #64748b;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.rc-upload-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.rc-upload-footer[hidden],
+.rc-upload-error[hidden] {
+    display: none;
+}
+
+.rc-clear-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    border: none;
+    background: #fef2f2;
+    color: #dc2626;
+    padding: 8px 11px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.rc-clear-btn:hover {
+    background: #fee2e2;
+}
+
+.rc-upload-error {
+    padding: 10px 12px;
+    border-radius: 7px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 12px;
+}
+
+/* ========================================
+   SUBMIT SECTION
+======================================== */
+
+.rc-submit-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #e2e8e5;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+.rc-submit-note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 180px;
+    color: #64748b;
+}
+
+.rc-submit-note i {
+    color: #15803d;
+    font-size: 16px;
+}
+
+.rc-submit-note p {
+    margin: 0;
+    font-size: 11px;
+}
+
+.rc-submit-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.rc-submit-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   RIGHT INFORMATION PANEL
+======================================== */
+
+.rc-info-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.rc-info-card {
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: var(--ct-shadow);
+}
+
+.rc-info-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.rc-info-icon {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.rc-info-heading h3 {
+    margin: 0;
+    color: #243247;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Reporting Guidelines */
+
+.rc-guideline {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 13px;
+}
+
+.rc-guideline:last-child {
+    margin-bottom: 0;
+}
+
+.rc-guideline i {
+    color: #16a34a;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.rc-guideline p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* ========================================
+   PRIORITY GUIDE
+======================================== */
+
+.rc-priority-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.rc-priority-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.rc-priority-item p {
+    margin: 7px 0 0;
+    font-size: 11px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.rc-priority {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.rc-priority.low {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.rc-priority.medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.rc-priority.high {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.rc-priority.emergency {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* ========================================
+   COMPLAINT PROCESS
+======================================== */
+
+.rc-process {
+    display: flex;
+    flex-direction: column;
+}
+
+.rc-process-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 24px;
+}
+
+.rc-process-item:last-child {
+    padding-bottom: 0;
+}
+
+.rc-process-item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 28px;
+    bottom: 0;
+    left: 13px;
+    width: 2px;
+    background: #dceee2;
+}
+
+.rc-process-item > span {
+    position: relative;
+    z-index: 1;
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf7ef;
+    border: 1px solid #c9e6d3;
+    color: #15803d;
+    border-radius: 50%;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.rc-process-item h4 {
+    margin: 2px 0 4px;
+    color: #334155;
+    font-size: 12px;
+}
+
+.rc-process-item p {
+    margin: 0;
+    color: #64748b;
+    font-size: 11px;
+}
+
+/* Help Card */
+
+.rc-help-card {
+    padding: 22px;
+    background: linear-gradient(
+        135deg,
+        #166534,
+        #15803d
+    );
+    color: #ffffff;
+    border-radius: 12px;
+}
+
+.rc-help-card > i {
+    font-size: 25px;
+    color: #bbf7d0;
+    margin-bottom: 10px;
+}
+
+.rc-help-card h3 {
+    margin: 0 0 7px;
+    font-size: 16px;
+}
+
+.rc-help-card p {
+    margin: 0 0 15px;
+    color: #dcfce7;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.rc-help-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #166534;
+    background: #ffffff;
+    border-radius: 7px;
+    padding: 9px 13px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* ========================================
+   SUCCESS AND ERROR MESSAGES
+======================================== */
+
+.rc-error-list {
+    margin: 8px 0 0;
+    padding-left: 18px;
+}
+
+.rc-success-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    padding: 23px;
+    margin-bottom: 23px;
+    border: 1px solid #bbf7d0;
+    background: #f0fdf4;
+    border-radius: 12px;
+}
+
+.rc-success-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #15803d;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.rc-success-info {
+    min-width: 0;
+}
+
+.rc-success-info h3 {
+    margin: 0 0 7px;
+    color: #166534;
+    font-size: 17px;
+}
+
+.rc-success-info p {
+    margin: 0 0 13px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.rc-tracking-id {
+    display: block;
+    padding: 10px 13px;
+    margin-bottom: 14px;
+    border: 1px solid #c6e2d0;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #166534;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1300px) {
+
+    .rc-layout {
+        grid-template-columns: minmax(0, 1fr) 245px;
+        gap: 18px;
+    }
+
+    .rc-card-body {
+        padding: 20px;
+    }
+
+    .rc-info-card {
+        padding: 17px;
+    }
+}
+
+@media (max-width: 1100px) {
+
+    .rc-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .rc-info-panel {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .rc-heading h2 {
+        font-size: 23px;
+    }
+
+    .rc-info-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .rc-card-header {
+        padding: 18px;
+    }
+
+    .rc-card-body {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .rc-breadcrumb {
+        margin-bottom: 15px;
+        font-size: 11px;
+    }
+
+    .rc-heading {
+        margin-bottom: 20px;
+    }
+
+    .rc-heading h2 {
+        font-size: 21px;
+    }
+
+    .rc-heading p {
+        font-size: 12px;
+    }
+
+    .rc-form {
+        gap: 17px;
+    }
+
+    .rc-form-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .rc-card-header {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .rc-card-header h3 {
+        font-size: 14px;
+    }
+
+    .rc-card-header p {
+        font-size: 10px;
+    }
+
+    .rc-section-icon {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        font-size: 15px;
+    }
+
+    .rc-step {
+        font-size: 17px;
+    }
+
+    .rc-card-body {
+        padding: 16px;
+    }
+
+    .rc-field input,
+    .rc-field select,
+    .rc-field textarea {
+        font-size: 16px;
+    }
+
+    .rc-upload-zone {
+        padding: 24px 12px;
+    }
+
+    .rc-image-preview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rc-submit-card {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px;
+    }
+
+    .rc-submit-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .rc-submit-actions .citizen-btn {
+        width: 100%;
+    }
+
+    .rc-success-card {
+        padding: 16px;
+        gap: 11px;
+    }
+
+    .rc-success-icon {
+        width: 35px;
+        height: 35px;
+        min-width: 35px;
+        font-size: 15px;
+    }
+
+    .rc-success-info h3 {
+        font-size: 14px;
+    }
+}

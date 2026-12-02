@@ -1,0 +1,1076 @@
+
+/* ========================================
+   SMARTCITY CONNECT - ABOUT PAGE
+======================================== */
+
+.about-page {
+    overflow: clip;
+}
+
+/* ========================================
+   PAGE HERO
+======================================== */
+
+.ab-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 45px 0 65px;
+    background: linear-gradient(
+        135deg,
+        #f0fdf4,
+        #eaf7ef,
+        #ffffff
+    );
+    border-bottom: 1px solid #d5eadb;
+}
+
+.ab-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.ab-hero-decoration {
+    position: absolute;
+    border: 45px solid rgba(21, 128, 61, 0.045);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.ab-circle-one {
+    width: 330px;
+    height: 330px;
+    top: -150px;
+    right: -80px;
+}
+
+.ab-circle-two {
+    width: 280px;
+    height: 280px;
+    bottom: -160px;
+    left: -60px;
+}
+
+.ab-breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    margin-bottom: 28px;
+    font-size: 12px;
+}
+
+.ab-breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    text-decoration: none;
+}
+
+.ab-breadcrumb a:hover {
+    color: #15803d;
+}
+
+.ab-breadcrumb > i {
+    color: #94a3b8;
+    font-size: 9px;
+}
+
+.ab-breadcrumb span {
+    color: #15803d;
+    font-weight: 600;
+}
+
+.ab-hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    padding: 8px 15px;
+    background: #ffffff;
+    border: 1px solid #d5eadb;
+    border-radius: 30px;
+    color: #15803d;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.ab-hero h1 {
+    margin-bottom: 17px;
+    color: #243247;
+    font-size: clamp(30px, 4.5vw, 52px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+}
+
+.ab-hero h1 span {
+    color: #15803d;
+}
+
+.ab-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* ========================================
+   INTRODUCTION
+======================================== */
+
+.ab-introduction {
+    background: #ffffff;
+}
+
+.ab-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.ab-intro-visual {
+    position: relative;
+    min-width: 0;
+    padding-bottom: 25px;
+}
+
+.ab-image-wrapper {
+    overflow: hidden;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #d5eadb;
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(20, 83, 45, 0.10);
+}
+
+.ab-image-wrapper img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+}
+
+.ab-image-card {
+    position: absolute;
+    right: -15px;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    max-width: 95%;
+    padding: 17px 22px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.10);
+}
+
+.ab-image-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #eaf7ef;
+    border-radius: 10px;
+    color: #15803d;
+    font-size: 23px;
+}
+
+.ab-image-card h4 {
+    margin-bottom: 5px;
+    color: #243247;
+    font-size: 13px;
+}
+
+.ab-image-card p {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.ab-intro-content h2,
+.ab-impact-content h2 {
+    margin-bottom: 20px;
+    color: #243247;
+    font-size: clamp(28px, 3.5vw, 40px);
+    line-height: 1.25;
+    letter-spacing: -0.8px;
+}
+
+.ab-intro-content h2 span,
+.ab-impact-content h2 span {
+    display: block;
+    color: #15803d;
+}
+
+.ab-intro-content > p,
+.ab-impact-content > p {
+    margin-bottom: 15px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.95;
+}
+
+.ab-intro-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin: 25px 0 28px;
+}
+
+.ab-intro-benefits > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.ab-intro-benefits i {
+    color: #15803d;
+    font-size: 15px;
+}
+
+/* ========================================
+   MISSION AND VISION
+======================================== */
+
+.ab-purpose {
+    background: #f5f8f6;
+    border-top: 1px solid #e2e8e5;
+    border-bottom: 1px solid #e2e8e5;
+}
+
+.ab-purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.ab-purpose-card {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-top: 4px solid #15803d;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.035);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.ab-purpose-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+}
+
+.ab-purpose-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.ab-purpose-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    background: #eaf7ef;
+    border-radius: 15px;
+    color: #15803d;
+    font-size: 29px;
+}
+
+.ab-purpose-top > span {
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.ab-purpose-card h3 {
+    margin-bottom: 15px;
+    color: #243247;
+    font-size: 25px;
+}
+
+.ab-purpose-card > p {
+    flex: 1;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.95;
+}
+
+.ab-purpose-footer {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8e5;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ab-vision {
+    border-top-color: #2563eb;
+}
+
+.ab-vision .ab-purpose-icon {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.ab-vision .ab-purpose-footer {
+    color: #2563eb;
+}
+
+/* ========================================
+   PROJECT OBJECTIVES
+======================================== */
+
+.ab-objectives {
+    background: #ffffff;
+}
+
+.ab-objective-card {
+    min-width: 0;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 14px;
+    transition: transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.ab-objective-card:hover {
+    transform: translateY(-5px);
+    border-color: #bbdfc6;
+    box-shadow: 0 10px 25px rgba(21, 128, 61, 0.07);
+}
+
+.ab-objective-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.ab-objective-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 57px;
+    height: 57px;
+    background: #eaf7ef;
+    border-radius: 12px;
+    color: #15803d;
+    font-size: 23px;
+}
+
+.ab-objective-number {
+    color: #dce7df;
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.ab-objective-card h3 {
+    margin-bottom: 12px;
+    color: #243247;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.ab-objective-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* ========================================
+   CORE VALUES
+======================================== */
+
+.ab-values {
+    background: #f5f8f6;
+    border-top: 1px solid #e2e8e5;
+    border-bottom: 1px solid #e2e8e5;
+}
+
+.ab-value-card {
+    padding: 30px 22px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 14px;
+    text-align: center;
+    transition: transform 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.ab-value-card:hover {
+    transform: translateY(-5px);
+    border-color: #bbdfc6;
+}
+
+.ab-value-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    background: #eaf7ef;
+    border-radius: 50%;
+    color: #15803d;
+    font-size: 26px;
+}
+
+.ab-value-card h3 {
+    margin-bottom: 12px;
+    color: #243247;
+    font-size: 17px;
+}
+
+.ab-value-card p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.85;
+}
+
+/* ========================================
+   PLATFORM ROLES
+======================================== */
+
+.ab-roles {
+    background: #ffffff;
+}
+
+.ab-role-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 16px;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.ab-role-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+.ab-role-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.ab-role-top > span {
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.ab-role-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    border-radius: 13px;
+    font-size: 25px;
+}
+
+.ab-role-icon.green {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.ab-role-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.ab-role-icon.purple {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.ab-role-card h3 {
+    margin-bottom: 13px;
+    color: #243247;
+    font-size: 22px;
+}
+
+.ab-role-card > p {
+    flex: 1;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.ab-role-divider {
+    height: 1px;
+    margin: 23px 0;
+    background: #e2e8e5;
+}
+
+.ab-role-card h4 {
+    margin-bottom: 17px;
+    color: #334155;
+    font-size: 13px;
+}
+
+.ab-role-features {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.ab-role-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.ab-role-features i {
+    margin-top: 3px;
+    flex-shrink: 0;
+    color: #15803d;
+    font-size: 13px;
+}
+
+/* ========================================
+   IMPACT SECTION
+======================================== */
+
+.ab-impact {
+    background: #f5f8f6;
+    border-top: 1px solid #e2e8e5;
+    border-bottom: 1px solid #e2e8e5;
+}
+
+.ab-impact-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.ab-impact-content .sc-btn {
+    margin-top: 12px;
+}
+
+.ab-impact-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.ab-impact-card {
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+}
+
+.ab-impact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 17px;
+    background: #eaf7ef;
+    border-radius: 10px;
+    color: #15803d;
+    font-size: 20px;
+}
+
+.ab-impact-card h3 {
+    margin-bottom: 10px;
+    color: #243247;
+    font-size: 15px;
+}
+
+.ab-impact-card p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.85;
+}
+
+/* ========================================
+   CALL TO ACTION
+======================================== */
+
+.ab-cta-section {
+    padding: 65px 0;
+    background: #ffffff;
+}
+
+.ab-cta {
+    position: relative;
+    overflow: hidden;
+    padding: 60px 35px;
+    background: linear-gradient(
+        135deg,
+        #14532d,
+        #15803d
+    );
+    border-radius: 20px;
+    text-align: center;
+}
+
+.ab-cta-decoration {
+    position: absolute;
+    top: -140px;
+    right: -100px;
+    width: 350px;
+    height: 350px;
+    border: 55px solid rgba(255, 255, 255, 0.055);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.ab-cta-content {
+    position: relative;
+    z-index: 1;
+}
+
+.ab-cta-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    padding: 8px 14px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 30px;
+    color: #dcfce7;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.ab-cta h2 {
+    margin-bottom: 17px;
+    color: #ffffff;
+    font-size: clamp(28px, 4vw, 43px);
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.ab-cta p {
+    max-width: 630px;
+    margin: 0 auto;
+    color: #dcfce7;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.ab-cta-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.ab-btn-white,
+.ab-btn-transparent {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 47px;
+    padding: 13px 22px;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.ab-btn-white {
+    background: #ffffff;
+    color: #15803d;
+}
+
+.ab-btn-white:hover {
+    background: #dcfce7;
+    color: #14532d;
+    transform: translateY(-2px);
+}
+
+.ab-btn-transparent {
+    background: transparent;
+    color: #ffffff;
+}
+
+.ab-btn-transparent:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   RESPONSIVE - LARGE TABLET
+======================================== */
+
+@media (max-width: 1150px) {
+
+    .ab-intro-grid {
+        gap: 40px;
+    }
+
+    .ab-impact-grid {
+        gap: 35px;
+    }
+
+    .ab-objective-card,
+    .ab-role-card {
+        padding: 23px;
+    }
+
+    .ab-purpose-card {
+        padding: 28px;
+    }
+
+    .ab-value-card {
+        padding: 25px 17px;
+    }
+
+    .ab-image-card {
+        right: 0;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 992px) {
+
+    .ab-intro-grid,
+    .ab-impact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .ab-intro-visual {
+        width: 100%;
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    .ab-intro-content h2 span,
+    .ab-impact-content h2 span {
+        display: inline;
+    }
+
+    .ab-values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ab-purpose-grid {
+        gap: 20px;
+    }
+
+    .ab-cta-section {
+        padding: 45px 0;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - SMALL TABLET
+======================================== */
+
+@media (max-width: 768px) {
+
+    .ab-purpose-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ab-hero {
+        padding: 35px 0 45px;
+    }
+
+    .ab-breadcrumb {
+        margin-bottom: 22px;
+    }
+
+    .ab-purpose-card {
+        padding: 25px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    .ab-hero {
+        padding: 25px 0 35px;
+    }
+
+    .ab-breadcrumb {
+        font-size: 11px;
+    }
+
+    .ab-hero-label {
+        font-size: 9px;
+    }
+
+    .ab-hero h1 {
+        font-size: 30px;
+        letter-spacing: -0.7px;
+    }
+
+    .ab-hero p {
+        font-size: 12px;
+        line-height: 1.85;
+    }
+
+    .ab-intro-grid {
+        gap: 25px;
+    }
+
+    .ab-image-wrapper {
+        padding: 7px;
+        border-radius: 15px;
+    }
+
+    .ab-image-wrapper img {
+        border-radius: 10px;
+    }
+
+    .ab-image-card {
+        padding: 12px;
+        gap: 10px;
+        border-radius: 9px;
+    }
+
+    .ab-image-card-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+    .ab-image-card h4 {
+        font-size: 11px;
+    }
+
+    .ab-image-card p {
+        font-size: 9px;
+    }
+
+    .ab-intro-content h2,
+    .ab-impact-content h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .ab-intro-content > p,
+    .ab-impact-content > p {
+        font-size: 13px;
+    }
+
+    .ab-intro-benefits > div {
+        font-size: 12px;
+    }
+
+    .ab-intro-content > .sc-btn,
+    .ab-impact-content > .sc-btn {
+        width: 100%;
+    }
+
+    .ab-purpose-card {
+        padding: 22px;
+    }
+
+    .ab-purpose-icon {
+        width: 54px;
+        height: 54px;
+        font-size: 23px;
+    }
+
+    .ab-purpose-card h3 {
+        font-size: 21px;
+    }
+
+    .ab-purpose-card > p {
+        font-size: 13px;
+    }
+
+    .ab-purpose-footer {
+        font-size: 11px;
+    }
+
+    .ab-objective-card,
+    .ab-role-card {
+        padding: 22px;
+    }
+
+    .ab-objective-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+    .ab-objective-number {
+        font-size: 29px;
+    }
+
+    .ab-values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .ab-value-card {
+        padding: 20px 12px;
+    }
+
+    .ab-value-icon {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 15px;
+        font-size: 21px;
+    }
+
+    .ab-value-card h3 {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .ab-value-card p {
+        font-size: 11px;
+    }
+
+    .ab-role-icon {
+        width: 52px;
+        height: 52px;
+        font-size: 22px;
+    }
+
+    .ab-role-card h3 {
+        font-size: 20px;
+    }
+
+    .ab-impact-grid {
+        gap: 25px;
+    }
+
+    .ab-impact-cards {
+        gap: 12px;
+    }
+
+    .ab-impact-card {
+        padding: 17px 13px;
+    }
+
+    .ab-impact-card h3 {
+        font-size: 13px;
+    }
+
+    .ab-impact-card p {
+        font-size: 11px;
+    }
+
+    .ab-impact-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 17px;
+    }
+
+    .ab-cta-section {
+        padding: 30px 0;
+    }
+
+    .ab-cta {
+        padding: 35px 20px;
+        border-radius: 14px;
+    }
+
+    .ab-cta h2 {
+        font-size: 28px;
+    }
+
+    .ab-cta p {
+        font-size: 12px;
+    }
+
+    .ab-cta-buttons {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 24px;
+    }
+
+    .ab-btn-white,
+    .ab-btn-transparent {
+        width: 100%;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .ab-values-grid,
+    .ab-impact-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ab-purpose-card,
+    .ab-objective-card,
+    .ab-value-card,
+    .ab-role-card,
+    .ab-btn-white,
+    .ab-btn-transparent {
+        transition: none;
+    }
+
+    .ab-purpose-card:hover,
+    .ab-objective-card:hover,
+    .ab-value-card:hover,
+    .ab-role-card:hover,
+    .ab-btn-white:hover,
+    .ab-btn-transparent:hover {
+        transform: none;
+    }
+}

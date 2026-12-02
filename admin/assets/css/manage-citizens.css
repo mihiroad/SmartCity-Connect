@@ -1,0 +1,852 @@
+/* =========================================
+   SMARTCITY CONNECT - MANAGE CITIZENS
+========================================= */
+
+.ac-page {
+    min-width: 0;
+}
+
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.ac-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.ac-breadcrumb a {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.ac-breadcrumb a:hover {
+    color: #15803d;
+}
+
+.ac-breadcrumb i {
+    color: #94a3b8;
+    font-size: 9px;
+}
+
+.ac-breadcrumb span {
+    color: #15803d;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   STATISTIC CARDS
+========================================= */
+
+.ac-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 26px;
+}
+
+.ac-stat-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 23px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(15, 23, 42, 0.03);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.ac-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.ac-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.ac-stat-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.ac-stat-icon.green {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.ac-stat-icon.red {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.ac-stat-info {
+    min-width: 0;
+}
+
+.ac-stat-info p {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.ac-stat-info h2 {
+    color: #243247;
+    font-size: 29px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 5px;
+}
+
+.ac-stat-info small {
+    display: block;
+    color: #94a3b8;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   FILTER CARD
+========================================= */
+
+.ac-page .ac-filter-card {
+    padding: 24px;
+    margin-bottom: 25px;
+}
+
+.ac-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #e8eee9;
+}
+
+.ac-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.ac-card-heading h2 {
+    color: #243247;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.ac-card-heading p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   FILTER GRID
+========================================= */
+
+.ac-filter-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 2fr)
+        minmax(0, 1fr)
+        auto;
+    align-items: end;
+    gap: 18px;
+}
+
+.ac-filter-grid .admin-form-group {
+    margin-bottom: 0;
+    min-width: 0;
+}
+
+.ac-search-input {
+    position: relative;
+}
+
+.ac-search-input > i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.ac-search-input .admin-form-control {
+    padding-left: 40px;
+}
+
+.ac-filter-grid .admin-form-control {
+    min-height: 44px;
+    width: 100%;
+}
+
+.ac-filter-grid select {
+    cursor: pointer;
+}
+
+.ac-filter-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.ac-filter-actions .admin-btn {
+    min-height: 44px;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   TABLE CARD
+========================================= */
+
+.ac-table-card {
+    margin-bottom: 25px;
+    min-width: 0;
+}
+
+.ac-table-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 23px;
+}
+
+.ac-table-heading h2 {
+    color: #243247;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.ac-table-heading p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.ac-record-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 13px;
+    background: #f0fdf4;
+    border: 1px solid #d5eadb;
+    border-radius: 8px;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ac-page .admin-table-wrapper {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.ac-page .ac-table {
+    width: 100%;
+    min-width: 900px;
+}
+
+.ac-page .ac-table th {
+    padding: 16px 15px;
+    font-size: 11px;
+}
+
+.ac-page .ac-table td {
+    padding: 19px 15px;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.ac-page .ac-table tbody tr:hover {
+    background: #f8fcf9;
+}
+
+
+/* =========================================
+   CITIZEN INFORMATION
+========================================= */
+
+.ac-citizen-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 145px;
+}
+
+.ac-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 50%;
+    font-size: 16px;
+}
+
+.ac-citizen-info > div:last-child {
+    min-width: 0;
+}
+
+.ac-citizen-info strong {
+    display: block;
+    color: #243247;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.ac-citizen-info small {
+    display: block;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   CONTACT DETAILS
+========================================= */
+
+.ac-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 170px;
+    max-width: 250px;
+}
+
+.ac-contact span {
+    color: #475569;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.ac-contact small {
+    color: #64748b;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.ac-contact i {
+    width: 15px;
+    color: #94a3b8;
+    margin-right: 4px;
+}
+
+
+/* =========================================
+   COMPLAINT COUNTS
+========================================= */
+
+.ac-complaint-count {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.ac-complaint-count strong {
+    color: #243247;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ac-complaint-count small {
+    color: #15803d;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.ac-complaint-count i {
+    margin-right: 4px;
+}
+
+
+/* =========================================
+   JOINING DATE
+========================================= */
+
+.ac-joined-date {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.ac-joined-date i {
+    color: #94a3b8;
+}
+
+
+/* =========================================
+   ACCOUNT STATUS
+========================================= */
+
+.ac-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ac-status.active {
+    background: #e8f8ef;
+    color: #15803d;
+}
+
+.ac-status.blocked {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.ac-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+
+/* =========================================
+   BLOCK / UNBLOCK BUTTONS
+========================================= */
+
+.ac-action-form {
+    margin: 0;
+}
+
+.ac-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-width: 88px;
+    min-height: 35px;
+    padding: 8px 12px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.ac-action-btn.block-btn {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #dc2626;
+}
+
+.ac-action-btn.block-btn:hover {
+    background: #dc2626;
+    border-color: #dc2626;
+    color: #ffffff;
+}
+
+.ac-action-btn.unblock-btn {
+    background: #eaf7ef;
+    border-color: #d5eadb;
+    color: #15803d;
+}
+
+.ac-action-btn.unblock-btn:hover {
+    background: #15803d;
+    border-color: #15803d;
+    color: #ffffff;
+}
+
+.ac-action-btn:focus-visible {
+    outline: 3px solid #94a3b8;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   PAGINATION
+========================================= */
+
+.ac-pagination-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 23px;
+    border-top: 1px solid #e8eee9;
+}
+
+.ac-pagination-wrapper > p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.ac-pagination-wrapper > p strong {
+    color: #243247;
+}
+
+.ac-pagination-wrapper .admin-pagination {
+    padding: 0;
+}
+
+
+/* =========================================
+   INFORMATION CARD
+========================================= */
+
+.ac-information-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-left: 4px solid #15803d;
+    border-radius: 10px;
+}
+
+.ac-information-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.ac-information-card h3 {
+    color: #243247;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.ac-information-card p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   RESPONSIVE - LAPTOP
+========================================= */
+
+@media (max-width: 1300px) {
+
+    .ac-stat-card {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .ac-stat-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 18px;
+    }
+
+    .ac-stat-info h2 {
+        font-size: 25px;
+    }
+
+    .ac-stat-info p {
+        font-size: 12px;
+    }
+
+    .ac-filter-grid {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .ac-filter-actions {
+        grid-column: 1 / -1;
+        justify-content: flex-end;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .ac-stats {
+        gap: 15px;
+    }
+
+    .ac-stat-card {
+        flex-direction: column;
+    }
+
+    .ac-page .ac-filter-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .ac-stats {
+        gap: 12px;
+    }
+
+    .ac-stat-card {
+        padding: 15px;
+    }
+
+    .ac-stat-info h2 {
+        font-size: 24px;
+    }
+
+    .ac-stat-info small {
+        font-size: 10px;
+    }
+
+    .ac-page .ac-filter-card {
+        padding: 18px;
+    }
+
+    .ac-filter-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .ac-filter-actions {
+        grid-column: auto;
+    }
+
+    .ac-table-heading {
+        padding: 18px;
+    }
+
+
+    /* Mobile citizen cards */
+
+    .ac-page .ac-table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .ac-page .ac-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    .ac-page .ac-table tbody {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+        background: #f5f8f6;
+    }
+
+    .ac-page .ac-table tbody tr {
+        display: block;
+        min-width: 0;
+        padding: 16px;
+        background: #ffffff;
+        border: 1px solid #e2e8e5;
+        border-radius: 10px;
+    }
+
+    .ac-page .ac-table td {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        width: 100%;
+        padding: 13px 0;
+        border: none;
+        border-bottom: 1px solid #edf2ee;
+        text-align: right;
+        overflow-wrap: anywhere;
+    }
+
+    .ac-page .ac-table td::before {
+        content: attr(data-label);
+        flex: 0 0 85px;
+        color: #64748b;
+        font-size: 11px;
+        font-weight: 600;
+        text-align: left;
+    }
+
+    .ac-page .ac-table td > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .ac-page .ac-table td:first-child {
+        display: block;
+        text-align: left;
+        padding-top: 0;
+    }
+
+    .ac-page .ac-table td:first-child::before {
+        display: none;
+    }
+
+    .ac-page .ac-table td:last-child {
+        display: block;
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+
+    .ac-page .ac-table td:last-child::before {
+        display: none;
+    }
+
+    .ac-contact {
+        max-width: 100%;
+    }
+
+    .ac-action-btn {
+        width: 100%;
+        min-height: 40px;
+        font-size: 12px;
+    }
+
+    .ac-pagination-wrapper {
+        justify-content: center;
+        text-align: center;
+        padding: 18px 12px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - SMALL MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+    .ac-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .ac-stat-card {
+        flex-direction: row;
+        align-items: center;
+        padding: 17px;
+        gap: 15px;
+    }
+
+    .ac-stat-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+    }
+
+    .ac-stat-info h2 {
+        font-size: 25px;
+    }
+
+    .ac-stat-info p {
+        font-size: 12px;
+    }
+
+    .ac-filter-actions {
+        justify-content: stretch;
+    }
+
+    .ac-filter-actions .admin-btn {
+        flex: 1;
+    }
+
+    .ac-table-heading h2 {
+        font-size: 16px;
+    }
+
+    .ac-page .ac-table tbody {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    .ac-page .ac-table tbody tr {
+        padding: 14px;
+    }
+
+    .ac-information-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .ac-information-icon {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        font-size: 16px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ac-stat-card,
+    .ac-action-btn {
+        transition: none;
+    }
+
+    .ac-stat-card:hover {
+        transform: none;
+    }
+
+}

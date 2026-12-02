@@ -1,0 +1,1009 @@
+/* ========================================
+   SMARTCITY CONNECT - VIEW COMPLAINT
+======================================== */
+
+/* Breadcrumb */
+
+.vc-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.vc-breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #15803d;
+    font-weight: 600;
+}
+
+.vc-breadcrumb > i {
+    font-size: 9px;
+    color: #94a3b8;
+}
+
+/* Page Heading */
+
+.vc-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.vc-heading h2 {
+    margin: 0 0 5px;
+    color: #243247;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.vc-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* ========================================
+   COMPLAINT SUMMARY
+======================================== */
+
+.vc-summary-card {
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 13px;
+    padding: 25px;
+    margin-bottom: 24px;
+    box-shadow: var(--ct-shadow);
+}
+
+.vc-summary-top {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.vc-summary-icon {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 13px;
+    font-size: 27px;
+}
+
+.vc-summary-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.vc-tracking-id {
+    display: inline-block;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.vc-summary-info h2 {
+    margin: 7px 0;
+    color: #243247;
+    font-size: 23px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.vc-summary-info p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.vc-summary-info p i {
+    margin-right: 5px;
+}
+
+.vc-summary-badges {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.vc-priority {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.vc-priority.low {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.vc-priority.medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.vc-priority.high {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.vc-priority.emergency {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.vc-summary-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid #edf1ee;
+}
+
+/* ========================================
+   COMMON CARDS
+======================================== */
+
+.vc-card {
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 13px;
+    margin-bottom: 24px;
+    box-shadow: var(--ct-shadow);
+}
+
+.vc-card-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 21px 24px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.vc-card-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.vc-card-header h3 {
+    margin: 0 0 4px;
+    color: #243247;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.vc-card-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.vc-card-body {
+    padding: 24px;
+}
+
+.vc-count {
+    margin-left: auto;
+    padding: 6px 11px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* ========================================
+   DETAILS GRID
+======================================== */
+
+.vc-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.vc-info-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 14px 0;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.vc-info-row:first-child {
+    padding-top: 0;
+}
+
+.vc-info-row:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.vc-info-row > span:first-child {
+    color: #64748b;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.vc-info-row strong {
+    color: #334155;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: right;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Description */
+
+.vc-description {
+    margin-top: 20px;
+}
+
+.vc-description h4 {
+    margin: 0 0 10px;
+    color: #334155;
+    font-size: 13px;
+}
+
+.vc-description p {
+    margin: 0;
+    padding: 16px;
+    background: #f8faf9;
+    border: 1px solid #edf1ee;
+    border-radius: 8px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   LEAFLET MAP
+======================================== */
+
+.vc-map {
+    width: 100%;
+    height: 350px;
+    border: 1px solid #dce5df;
+    border-radius: 10px;
+    background: #f1f5f3;
+    overflow: hidden;
+    position: relative;
+    z-index: 0;
+}
+
+.vc-coordinate-info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+    padding: 12px 15px;
+    background: #f8faf9;
+    border: 1px solid #edf1ee;
+    border-radius: 7px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.vc-coordinate-info i {
+    color: #15803d;
+    margin-right: 5px;
+}
+
+/* ========================================
+   IMAGE GALLERY
+======================================== */
+
+.vc-image-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.vc-image-item {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    aspect-ratio: 4 / 3;
+    border: 1px solid #e2e8e5;
+    border-radius: 10px;
+    background: #f1f5f9;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.vc-image-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.vc-image-item:hover img {
+    transform: scale(1.06);
+}
+
+.vc-image-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 12px;
+    background: rgba(15, 23, 42, 0.65);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* ========================================
+   IMAGE PREVIEW MODAL
+======================================== */
+
+.vc-image-modal {
+    position: fixed;
+    inset: 0;
+    width: fit-content;
+    height: fit-content;
+    max-width: 92vw;
+    max-height: 92vh;
+    margin: auto;
+    padding: 0;
+    border: none;
+    border-radius: 12px;
+    background: #111827;
+    overflow: hidden;
+}
+
+.vc-image-modal::backdrop {
+    background: rgba(0, 0, 0, 0.88);
+}
+
+.vc-image-modal img {
+    display: block;
+    max-width: 92vw;
+    max-height: 88vh;
+    object-fit: contain;
+}
+
+.vc-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.7);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* ========================================
+   OFFICER AND DEPARTMENT
+======================================== */
+
+.vc-officer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.vc-officer-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #f8fcf9;
+    border: 1px solid #dceee2;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+.vc-officer-avatar {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dcfce7;
+    color: #15803d;
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.vc-officer-box > div:last-child {
+    min-width: 0;
+}
+
+.vc-officer-box span {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.vc-officer-box h4 {
+    margin: 6px 0 0;
+    color: #243247;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   RESOLUTION CARD
+======================================== */
+
+.vc-resolution-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    padding: 24px;
+    margin-bottom: 24px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 12px;
+}
+
+.vc-resolution-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #15803d;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.vc-resolution-info {
+    min-width: 0;
+}
+
+.vc-resolution-info h3 {
+    margin: 0 0 9px;
+    color: #166534;
+    font-size: 18px;
+}
+
+.vc-resolution-info p {
+    margin: 0 0 14px;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.vc-resolution-date {
+    display: block;
+    margin-bottom: 17px;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ========================================
+   REJECTION CARD
+======================================== */
+
+.vc-rejection-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 23px;
+    margin-bottom: 24px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+    color: #b91c1c;
+}
+
+.vc-rejection-card > i {
+    font-size: 30px;
+}
+
+.vc-rejection-card h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+}
+
+.vc-rejection-card p {
+    margin: 0;
+    color: #991b1b;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   COMPLAINT TIMELINE
+======================================== */
+
+.vc-timeline {
+    display: flex;
+    flex-direction: column;
+}
+
+.vc-timeline-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding-bottom: 25px;
+}
+
+.vc-timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.vc-timeline-item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 30px;
+    bottom: 0;
+    left: 16px;
+    width: 2px;
+    background: #dceee2;
+}
+
+.vc-timeline-dot {
+    position: relative;
+    z-index: 1;
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf7ef;
+    border: 1px solid #c6e2d0;
+    border-radius: 50%;
+    color: #15803d;
+    font-size: 12px;
+}
+
+.vc-timeline-content {
+    flex: 1;
+    min-width: 0;
+    padding: 17px;
+    background: #fafcfb;
+    border: 1px solid #e2e8e5;
+    border-radius: 9px;
+}
+
+.vc-timeline-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 13px;
+}
+
+.vc-timeline-heading h4 {
+    margin: 0;
+    color: #334155;
+    font-size: 13px;
+}
+
+.vc-timeline-heading > span {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.vc-status-change {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 13px;
+}
+
+.vc-status-change > i {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.vc-timeline-remarks {
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #ffffff;
+    border: 1px solid #edf1ee;
+    border-radius: 7px;
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.vc-updated-by {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.vc-updated-by i {
+    color: #15803d;
+    margin-right: 5px;
+}
+
+.vc-timeline-content > p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* ========================================
+   EMPTY STATES
+======================================== */
+
+.vc-small-empty {
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.vc-small-empty > i {
+    margin-bottom: 15px;
+    color: #94a3b8;
+    font-size: 35px;
+}
+
+.vc-small-empty h4 {
+    margin: 0 0 8px;
+    color: #334155;
+    font-size: 15px;
+}
+
+.vc-small-empty p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.vc-empty-card {
+    padding: 60px 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 13px;
+    text-align: center;
+}
+
+.vc-empty-icon {
+    width: 85px;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 50%;
+    font-size: 34px;
+}
+
+.vc-empty-card h3 {
+    margin: 0 0 10px;
+    color: #243247;
+    font-size: 21px;
+}
+
+.vc-empty-card p {
+    max-width: 420px;
+    margin: 0 auto 23px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   BOTTOM ACTIONS AND FOOTER
+======================================== */
+
+.vc-bottom-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.vc-footer {
+    padding: 25px 0 0;
+    color: #94a3b8;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1200px) {
+
+    .vc-image-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1100px) {
+
+    .vc-details-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .vc-summary-badges {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .vc-heading h2 {
+        font-size: 23px;
+    }
+
+    .vc-summary-card {
+        padding: 20px;
+    }
+
+    .vc-card-header {
+        padding: 18px;
+    }
+
+    .vc-card-body {
+        padding: 18px;
+    }
+
+    .vc-image-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vc-officer-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .vc-map {
+        height: 290px;
+    }
+
+    .vc-timeline-item {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .vc-breadcrumb {
+        font-size: 11px;
+        gap: 7px;
+        margin-bottom: 15px;
+    }
+
+    .vc-heading {
+        margin-bottom: 20px;
+    }
+
+    .vc-heading h2 {
+        font-size: 21px;
+    }
+
+    .vc-heading p {
+        font-size: 12px;
+    }
+
+    .vc-heading > .citizen-btn {
+        width: 100%;
+    }
+
+    .vc-summary-card {
+        padding: 16px;
+        margin-bottom: 18px;
+    }
+
+    .vc-summary-top {
+        gap: 12px;
+    }
+
+    .vc-summary-icon {
+        width: 43px;
+        height: 43px;
+        min-width: 43px;
+        font-size: 19px;
+    }
+
+    .vc-summary-info h2 {
+        font-size: 18px;
+    }
+
+    .vc-summary-info p {
+        font-size: 11px;
+    }
+
+    .vc-summary-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .vc-summary-actions .citizen-btn {
+        width: 100%;
+    }
+
+    .vc-card {
+        margin-bottom: 18px;
+    }
+
+    .vc-card-header {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .vc-card-icon {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        font-size: 15px;
+    }
+
+    .vc-card-header h3 {
+        font-size: 14px;
+    }
+
+    .vc-card-header p {
+        font-size: 10px;
+    }
+
+    .vc-card-body {
+        padding: 15px;
+    }
+
+    .vc-count {
+        padding: 4px 7px;
+        font-size: 9px;
+    }
+
+    .vc-info-row {
+        gap: 12px;
+    }
+
+    .vc-info-row > span:first-child,
+    .vc-info-row strong {
+        font-size: 11px;
+    }
+
+    .vc-description p {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .vc-image-grid {
+        gap: 10px;
+    }
+
+    .vc-image-overlay {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    .vc-map {
+        height: 250px;
+    }
+
+    .vc-coordinate-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 7px;
+    }
+
+    .vc-officer-box {
+        padding: 15px;
+    }
+
+    .vc-officer-avatar {
+        width: 43px;
+        height: 43px;
+        min-width: 43px;
+        font-size: 18px;
+    }
+
+    .vc-officer-box h4 {
+        font-size: 13px;
+    }
+
+    .vc-timeline-dot {
+        width: 28px;
+        height: 28px;
+        min-width: 28px;
+        font-size: 10px;
+    }
+
+    .vc-timeline-item:not(:last-child)::before {
+        left: 13px;
+    }
+
+    .vc-timeline-content {
+        padding: 12px;
+    }
+
+    .vc-resolution-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .vc-resolution-icon {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        font-size: 17px;
+    }
+
+    .vc-resolution-info h3 {
+        font-size: 15px;
+    }
+
+    .vc-bottom-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .vc-bottom-actions .citizen-btn {
+        width: 100%;
+    }
+
+    .vc-empty-card {
+        padding: 40px 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .vc-image-item img {
+        transition: none;
+    }
+}

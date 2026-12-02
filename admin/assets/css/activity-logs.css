@@ -1,0 +1,890 @@
+/* =========================================
+   SMARTCITY CONNECT - ACTIVITY LOGS
+========================================= */
+
+.al-page {
+    min-width: 0;
+}
+
+
+/* BREADCRUMB */
+
+.al-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 12px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.al-breadcrumb a {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.al-breadcrumb a:hover {
+    color: #15803d;
+}
+
+.al-breadcrumb i {
+    font-size: 9px;
+    color: #94a3b8;
+}
+
+.al-breadcrumb span {
+    color: #15803d;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   STATISTIC CARDS
+========================================= */
+
+.al-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.al-stat-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 21px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(15, 23, 42, 0.03);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.al-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.al-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.al-stat-icon.green,
+.al-action-icon.green {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.al-stat-icon.blue,
+.al-action-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.al-stat-icon.purple,
+.al-action-icon.purple {
+    background: #f3e8ff;
+    color: #7c3aed;
+}
+
+.al-stat-icon.orange,
+.al-action-icon.orange {
+    background: #fff7ed;
+    color: #d97706;
+}
+
+.al-action-icon.red {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.al-stat-info {
+    min-width: 0;
+}
+
+.al-stat-info p {
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.al-stat-info h2 {
+    color: #243247;
+    font-size: 28px;
+    line-height: 1.4;
+    margin-bottom: 5px;
+}
+
+.al-stat-info small {
+    display: block;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   COMMON PANELS
+========================================= */
+
+.al-panel {
+    min-width: 0;
+    padding: 25px;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(15, 23, 42, 0.03);
+}
+
+.al-panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-bottom: 20px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #e8eee9;
+}
+
+.al-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.al-panel-heading h2 {
+    color: #243247;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.al-panel-heading p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   SEARCH AND FILTERS
+========================================= */
+
+.al-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: end;
+    gap: 18px;
+}
+
+.al-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.al-form-group label {
+    color: #334155;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.al-page .al-form-group input,
+.al-page .al-form-group select {
+    width: 100%;
+    min-width: 0;
+    min-height: 45px;
+    padding: 12px 14px;
+    background: #ffffff;
+    border: 1px solid #dce5df;
+    border-radius: 8px;
+    color: #243247;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.al-page .al-form-group input:focus,
+.al-page .al-form-group select:focus {
+    border-color: #15803d;
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.09);
+}
+
+.al-search {
+    position: relative;
+}
+
+.al-search i {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    pointer-events: none;
+}
+
+.al-page .al-search input {
+    padding-left: 39px;
+}
+
+.al-filter-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.al-filter-actions .admin-btn {
+    min-height: 45px;
+    white-space: nowrap;
+}
+
+.al-record-count {
+    margin-left: auto;
+    padding: 8px 13px;
+    background: #f0fdf4;
+    border: 1px solid #d5eadb;
+    color: #15803d;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   ACTIVITY TABLE
+========================================= */
+
+.al-table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e2e8e5;
+    border-radius: 9px;
+}
+
+.al-page .al-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+}
+
+.al-page .al-table th {
+    padding: 15px 13px;
+    background: #f5f8f6;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.al-page .al-table td {
+    padding: 18px 13px;
+    border-bottom: 1px solid #edf2ee;
+    color: #475569;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.al-page .al-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.al-page .al-table tbody tr:hover {
+    background: #f8fcf9;
+}
+
+.al-log-id {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* USER INFORMATION */
+
+.al-user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 145px;
+}
+
+.al-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    min-width: 39px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 50%;
+    font-size: 15px;
+}
+
+.al-user-info > div:last-child {
+    min-width: 0;
+}
+
+.al-user-info strong {
+    display: block;
+    color: #243247;
+    font-size: 12px;
+    margin-bottom: 6px;
+    overflow-wrap: anywhere;
+}
+
+
+/* ROLE BADGES */
+
+.al-role {
+    display: inline-flex;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.al-role.admin {
+    background: #f3e8ff;
+    color: #7c3aed;
+}
+
+.al-role.officer {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.al-role.citizen {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.al-role.unknown {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+
+/* ACTION INFORMATION */
+
+.al-action {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 155px;
+}
+
+.al-action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.al-action strong {
+    color: #334155;
+    font-size: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+
+/* ACTIVITY DETAILS */
+
+.al-details {
+    min-width: 220px;
+    max-width: 400px;
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.al-muted {
+    color: #94a3b8;
+    font-style: italic;
+}
+
+
+/* IP ADDRESS */
+
+.al-ip-address {
+    display: inline-block;
+    padding: 5px 8px;
+    background: #f1f5f9;
+    color: #475569;
+    border-radius: 5px;
+    font-family: Consolas, monospace;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+
+/* DATE AND TIME */
+
+.al-date {
+    min-width: 115px;
+}
+
+.al-date strong,
+.al-date small {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+
+.al-date strong {
+    color: #334155;
+    font-size: 11px;
+    margin-bottom: 7px;
+}
+
+.al-date small {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.al-date i {
+    color: #94a3b8;
+}
+
+
+/* =========================================
+   PAGINATION
+========================================= */
+
+.al-pagination-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 25px;
+}
+
+.al-pagination-wrapper p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.al-pagination {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.al-pagination a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 35px;
+    height: 35px;
+    padding: 0 9px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    color: #475569;
+    border-radius: 7px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.al-pagination a:hover {
+    color: #15803d;
+    border-color: #15803d;
+}
+
+.al-pagination a.active {
+    background: #15803d;
+    color: #ffffff;
+    border-color: #15803d;
+}
+
+.al-page-gap {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.al-empty-state {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.al-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 18px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 50%;
+    font-size: 27px;
+}
+
+.al-empty-state h3 {
+    color: #243247;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.al-empty-state p {
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+
+/* =========================================
+   INFORMATION CARD
+========================================= */
+
+.al-information-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e2e8e5;
+    border-left: 4px solid #15803d;
+    border-radius: 10px;
+}
+
+.al-information-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    background: #eaf7ef;
+    color: #15803d;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.al-information-card h3 {
+    color: #243247;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.al-information-card p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   RESPONSIVE - LAPTOP
+========================================= */
+
+@media (max-width: 1450px) {
+
+    .al-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 1200px) {
+
+    .al-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .al-filter-actions {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 992px) {
+
+    .al-panel {
+        padding: 20px;
+    }
+
+    .al-stat-card {
+        padding: 18px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .al-stats {
+        gap: 13px;
+    }
+
+    .al-stat-card {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .al-stat-info h2 {
+        font-size: 25px;
+    }
+
+    .al-panel {
+        padding: 18px;
+    }
+
+    .al-panel-heading {
+        flex-wrap: wrap;
+    }
+
+    .al-panel-heading h2 {
+        font-size: 16px;
+    }
+
+    .al-record-count {
+        margin-left: 0;
+    }
+
+    .al-filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .al-filter-actions .admin-btn {
+        flex: 1;
+    }
+
+
+    /* MOBILE TABLE CARDS */
+
+    .al-page .al-table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .al-page .al-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    .al-page .al-table tbody {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 12px;
+        background: #f5f8f6;
+    }
+
+    .al-page .al-table tbody tr {
+        display: block;
+        min-width: 0;
+        padding: 15px;
+        background: #ffffff;
+        border: 1px solid #e2e8e5;
+        border-radius: 10px;
+    }
+
+    .al-page .al-table td {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        width: 100%;
+        padding: 12px 0;
+        border: none;
+        border-bottom: 1px solid #edf2ee;
+        text-align: right;
+        overflow-wrap: anywhere;
+    }
+
+    .al-page .al-table tbody tr:last-child td {
+        border-bottom: 1px solid #edf2ee;
+    }
+
+    .al-page .al-table td::before {
+        content: attr(data-label);
+        flex: 0 0 85px;
+        color: #64748b;
+        font-size: 11px;
+        font-weight: 600;
+        text-align: left;
+    }
+
+    .al-page .al-table td:last-child {
+        border-bottom: none !important;
+    }
+
+    .al-user-info,
+    .al-action {
+        min-width: 0;
+        justify-content: flex-end;
+    }
+
+    .al-details {
+        min-width: 0;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .al-page .al-table td[data-label="Activity Details"] {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .al-page .al-table td[data-label="Activity Details"]::before {
+        flex: auto;
+    }
+
+    .al-date {
+        min-width: 0;
+    }
+
+    .al-date strong,
+    .al-date small {
+        justify-content: flex-end;
+    }
+
+    .al-pagination-wrapper {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .al-pagination {
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+    .al-panel {
+        padding: 15px;
+    }
+
+    .al-stat-card {
+        padding: 14px;
+    }
+
+    .al-stat-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 17px;
+    }
+
+    .al-stat-info p {
+        font-size: 11px;
+    }
+
+    .al-stat-info small {
+        font-size: 10px;
+    }
+
+    .al-page .al-form-group input,
+    .al-page .al-form-group select {
+        font-size: 16px;
+    }
+
+    .al-page .al-table tbody {
+        padding: 8px;
+    }
+
+    .al-page .al-table tbody tr {
+        padding: 12px;
+    }
+
+    .al-avatar {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        font-size: 12px;
+    }
+
+    .al-action-icon {
+        width: 30px;
+        height: 30px;
+        min-width: 30px;
+    }
+
+    .al-information-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+}
+
+@media (max-width: 350px) {
+
+    .al-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .al-stat-card {
+        flex-direction: row;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .al-stat-card {
+        transition: none;
+    }
+
+    .al-stat-card:hover {
+        transform: none;
+    }
+
+}

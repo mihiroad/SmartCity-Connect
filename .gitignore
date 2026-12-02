@@ -1,0 +1,30 @@
+# Database credentials
+/config/database.php
+.env
+.env.*
+
+# Uploaded citizen complaint images
+/uploads/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Backup archives
+*.zip
+*.rar
+
+# Private database backups
+/smartcity_connect.sql
+/database/smartcity_connect (1).sql

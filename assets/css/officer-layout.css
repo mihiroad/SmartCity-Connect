@@ -1,0 +1,1237 @@
+/* ========================================
+   SMARTCITY CONNECT - OFFICER COMMON LAYOUT
+======================================== */
+
+:root {
+    --of-primary: #15803d;
+    --of-primary-dark: #166534;
+    --of-primary-light: #eaf7ef;
+    --of-background: #f5f8f6;
+    --of-white: #ffffff;
+    --of-text: #243247;
+    --of-muted: #64748b;
+    --of-border: #e2e8e5;
+    --of-danger: #dc2626;
+    --of-sidebar-width: 260px;
+    --of-header-height: 78px;
+    --of-radius: 12px;
+    --of-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+/* ========================================
+   GLOBAL RESET
+======================================== */
+
+.officer-body,
+.officer-body * {
+    box-sizing: border-box;
+}
+
+.officer-body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: var(--of-background);
+    color: var(--of-text);
+    line-height: 1.6;
+}
+
+.officer-body a {
+    text-decoration: none;
+}
+
+.officer-body button,
+.officer-body input,
+.officer-body select,
+.officer-body textarea {
+    font-family: inherit;
+}
+
+.officer-body button {
+    cursor: pointer;
+}
+
+.officer-body img {
+    max-width: 100%;
+}
+
+.officer-body [hidden] {
+    display: none !important;
+}
+
+/* ========================================
+   MAIN LAYOUT
+======================================== */
+
+.officer-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.officer-main {
+    display: flex;
+    flex-direction: column;
+    margin-left: var(--of-sidebar-width);
+    width: calc(100% - var(--of-sidebar-width));
+    min-width: 0;
+    min-height: 100vh;
+}
+
+.officer-content {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 28px;
+}
+
+/* ========================================
+   SIDEBAR
+======================================== */
+
+.officer-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 1100;
+    display: flex;
+    flex-direction: column;
+    width: var(--of-sidebar-width);
+    height: 100vh;
+    height: 100dvh;
+    background: var(--of-white);
+    border-right: 1px solid var(--of-border);
+    overflow-y: auto;
+    overflow-x: hidden;
+    transition: transform 0.3s ease;
+}
+
+.officer-sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.officer-sidebar::-webkit-scrollbar-thumb {
+    background: #dce5df;
+    border-radius: 10px;
+}
+
+/* Sidebar Brand */
+
+.officer-sidebar-brand {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 25px 18px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.officer-brand-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.officer-brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    background: var(--of-primary);
+    color: #ffffff;
+    border-radius: 11px;
+    font-size: 21px;
+}
+
+.officer-brand-text h2 {
+    margin: 0;
+    color: var(--of-text);
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+    white-space: nowrap;
+}
+
+.officer-brand-text h2 span {
+    color: var(--of-primary);
+}
+
+.officer-brand-text p {
+    margin: 3px 0 0;
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.officer-sidebar-close {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 25px;
+    height: 25px;
+    background: transparent;
+    color: var(--of-muted);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* ========================================
+   SIDEBAR USER INFORMATION
+======================================== */
+
+.officer-sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 12px;
+    margin: 20px 15px 10px;
+    background: #f5f8f6;
+    border: 1px solid #edf1ee;
+    border-radius: 10px;
+}
+
+.officer-user-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    background: #dcfce7;
+    color: var(--of-primary);
+    border-radius: 50%;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.officer-user-info {
+    min-width: 0;
+}
+
+.officer-user-info h4 {
+    margin: 0 0 4px;
+    color: var(--of-text);
+    font-size: 13px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.officer-user-info span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--of-primary);
+    font-size: 10px;
+}
+
+.officer-user-info span i {
+    font-size: 7px;
+}
+
+/* ========================================
+   SIDEBAR NAVIGATION
+======================================== */
+
+.officer-sidebar-nav {
+    padding: 8px 14px;
+}
+
+.officer-menu-label {
+    margin: 17px 12px 9px;
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.officer-menu-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 45px;
+    padding: 11px 13px;
+    margin-bottom: 5px;
+    color: #526176;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.officer-menu-link i {
+    width: 19px;
+    flex-shrink: 0;
+    color: #64748b;
+    font-size: 16px;
+    text-align: center;
+}
+
+.officer-menu-link:hover {
+    background: var(--of-primary-light);
+    color: var(--of-primary);
+}
+
+.officer-menu-link:hover i {
+    color: var(--of-primary);
+}
+
+.officer-menu-link.active {
+    background: var(--of-primary);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(21, 128, 61, 0.15);
+}
+
+.officer-menu-link.active i {
+    color: #ffffff;
+}
+
+.officer-logout-link,
+.officer-logout-link i {
+    color: var(--of-danger);
+}
+
+.officer-logout-link:hover {
+    background: #fef2f2;
+    color: var(--of-danger);
+}
+
+.officer-logout-link:hover i {
+    color: var(--of-danger);
+}
+
+/* ========================================
+   SIDEBAR BOTTOM
+======================================== */
+
+.officer-sidebar-bottom {
+    margin-top: auto;
+    padding: 20px 15px 15px;
+}
+
+.officer-help-card {
+    padding: 17px;
+    background: linear-gradient(
+        135deg,
+        #f0fdf4,
+        #eaf7ef
+    );
+    border: 1px solid #d5eadb;
+    border-radius: 11px;
+}
+
+.officer-help-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 37px;
+    height: 37px;
+    margin-bottom: 12px;
+    background: #dcfce7;
+    color: var(--of-primary);
+    border-radius: 9px;
+    font-size: 17px;
+}
+
+.officer-help-card h4 {
+    margin: 0 0 7px;
+    color: var(--of-primary-dark);
+    font-size: 13px;
+}
+
+.officer-help-card p {
+    margin: 0 0 13px;
+    color: var(--of-muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.officer-help-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--of-primary);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.officer-help-card a:hover {
+    text-decoration: underline;
+}
+
+.officer-sidebar-footer {
+    padding-top: 17px;
+    text-align: center;
+}
+
+.officer-sidebar-footer p {
+    margin: 0 0 4px;
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.officer-sidebar-footer span {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+/* ========================================
+   SIDEBAR OVERLAY
+======================================== */
+
+.officer-sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1090;
+    background: rgba(15, 23, 42, 0.45);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+
+/* ========================================
+   TOPBAR
+======================================== */
+
+.officer-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: var(--of-header-height);
+    padding: 14px 28px;
+    background: #ffffff;
+    border-bottom: 1px solid var(--of-border);
+}
+
+.officer-topbar-left,
+.officer-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.officer-topbar-left {
+    flex: 1;
+    min-width: 0;
+}
+
+.officer-topbar-right {
+    flex-shrink: 0;
+}
+
+/* Mobile Menu Button */
+
+.officer-menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    background: #f5f8f6;
+    color: var(--of-text);
+    border: 1px solid var(--of-border);
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+/* Page Heading */
+
+.officer-page-heading {
+    min-width: 0;
+}
+
+.officer-page-heading h1 {
+    margin: 0 0 3px;
+    color: var(--of-text);
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.officer-page-heading p {
+    margin: 0;
+    color: var(--of-muted);
+    font-size: 12px;
+}
+
+/* Assigned Complaints Button */
+
+.officer-header-task-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 39px;
+    padding: 10px 15px;
+    background: var(--of-primary);
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.officer-header-task-btn:hover {
+    background: var(--of-primary-dark);
+}
+
+/* ========================================
+   NOTIFICATION BELL
+======================================== */
+
+.officer-notification-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: #f5f8f6;
+    color: #475569;
+    border: 1px solid var(--of-border);
+    border-radius: 9px;
+    font-size: 18px;
+    transition: 0.2s ease;
+}
+
+.officer-notification-btn:hover {
+    background: var(--of-primary-light);
+    color: var(--of-primary);
+}
+
+.officer-notification-count {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 19px;
+    height: 19px;
+    padding: 0 4px;
+    background: #dc2626;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.officer-header-divider {
+    width: 1px;
+    height: 34px;
+    background: var(--of-border);
+}
+
+/* ========================================
+   HEADER PROFILE
+======================================== */
+
+.officer-header-profile {
+    position: relative;
+}
+
+.officer-profile-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    text-align: left;
+}
+
+.officer-header-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 41px;
+    height: 41px;
+    min-width: 41px;
+    background: #dcfce7;
+    color: var(--of-primary);
+    border-radius: 50%;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.officer-header-user-info {
+    max-width: 125px;
+    min-width: 0;
+}
+
+.officer-header-user-info h4 {
+    margin: 0 0 3px;
+    color: var(--of-text);
+    font-size: 12px;
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.officer-header-user-info span {
+    color: var(--of-muted);
+    font-size: 11px;
+}
+
+.officer-profile-arrow {
+    color: #94a3b8;
+    font-size: 10px;
+    transition: transform 0.2s ease;
+}
+
+.officer-profile-toggle[aria-expanded="true"]
+.officer-profile-arrow {
+    transform: rotate(180deg);
+}
+
+/* ========================================
+   PROFILE DROPDOWN
+======================================== */
+
+.officer-profile-dropdown {
+    position: absolute;
+    top: calc(100% + 17px);
+    right: 0;
+    z-index: 1050;
+    width: 230px;
+    max-width: calc(100vw - 24px);
+    padding: 8px;
+    background: #ffffff;
+    border: 1px solid var(--of-border);
+    border-radius: 11px;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+}
+
+.officer-dropdown-heading {
+    padding: 11px 12px;
+}
+
+.officer-dropdown-heading strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--of-text);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.officer-dropdown-heading span {
+    color: var(--of-muted);
+    font-size: 11px;
+}
+
+.officer-dropdown-divider {
+    height: 1px;
+    margin: 6px 0;
+    background: #edf1ee;
+}
+
+.officer-profile-dropdown a {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 11px 12px;
+    color: #475569;
+    border-radius: 7px;
+    font-size: 12px;
+    transition: 0.2s ease;
+}
+
+.officer-profile-dropdown a i {
+    width: 17px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.officer-profile-dropdown a:hover {
+    background: var(--of-primary-light);
+    color: var(--of-primary);
+}
+
+.officer-profile-dropdown a:hover i {
+    color: var(--of-primary);
+}
+
+.officer-profile-dropdown .officer-dropdown-logout,
+.officer-profile-dropdown .officer-dropdown-logout i {
+    color: var(--of-danger);
+}
+
+.officer-profile-dropdown .officer-dropdown-logout:hover {
+    background: #fef2f2;
+}
+
+/* ========================================
+   COMMON SECTION HEADING
+======================================== */
+
+.officer-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.officer-section-heading h2 {
+    margin: 0 0 5px;
+    color: var(--of-text);
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.officer-section-heading p {
+    margin: 0;
+    color: var(--of-muted);
+    font-size: 13px;
+}
+
+/* ========================================
+   COMMON CARD
+======================================== */
+
+.officer-card {
+    min-width: 0;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid var(--of-border);
+    border-radius: var(--of-radius);
+    box-shadow: var(--of-shadow);
+}
+
+.officer-card-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 18px;
+    color: var(--of-text);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.officer-card-title i {
+    color: var(--of-primary);
+}
+
+/* ========================================
+   COMMON BUTTONS
+======================================== */
+
+.officer-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 41px;
+    padding: 10px 17px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.officer-btn-primary {
+    background: var(--of-primary);
+    color: #ffffff;
+    border-color: var(--of-primary);
+}
+
+.officer-btn-primary:hover {
+    background: var(--of-primary-dark);
+    border-color: var(--of-primary-dark);
+}
+
+.officer-btn-outline {
+    background: #ffffff;
+    color: var(--of-primary);
+    border-color: #cce3d3;
+}
+
+.officer-btn-outline:hover {
+    background: var(--of-primary-light);
+}
+
+.officer-btn-danger {
+    background: #fef2f2;
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+.officer-btn-danger:hover {
+    background: #fee2e2;
+}
+
+.officer-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   COMMON ALERT MESSAGES
+======================================== */
+
+.officer-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 17px;
+    margin-bottom: 20px;
+    border: 1px solid;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.officer-alert.success {
+    background: #f0fdf4;
+    color: #166534;
+    border-color: #bbf7d0;
+}
+
+.officer-alert.error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border-color: #fecaca;
+}
+
+.officer-alert.warning {
+    background: #fffbeb;
+    color: #b45309;
+    border-color: #fde68a;
+}
+
+.officer-alert.info {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border-color: #bfdbfe;
+}
+
+/* ========================================
+   COMPLAINT STATUS BADGES
+======================================== */
+
+.officer-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.officer-status.pending {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.officer-status.verified {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.officer-status.assigned {
+    background: #f3e8ff;
+    color: #7e22ce;
+}
+
+.officer-status.in_progress {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.officer-status.resolved {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.officer-status.rejected {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.officer-status.reopened {
+    background: #fce7f3;
+    color: #be185d;
+}
+
+.officer-status.closed {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+/* ========================================
+   PRIORITY BADGES
+======================================== */
+
+.officer-priority {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.officer-priority.low {
+    background: #eaf7ef;
+    color: #15803d;
+}
+
+.officer-priority.medium {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.officer-priority.high {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.officer-priority.emergency {
+    background: #991b1b;
+    color: #ffffff;
+}
+
+/* ========================================
+   COMMON FORM ELEMENTS
+======================================== */
+
+.officer-form-group {
+    margin-bottom: 19px;
+}
+
+.officer-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.officer-form-control {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 12px 14px;
+    background: #ffffff;
+    border: 1px solid #dce5df;
+    border-radius: 8px;
+    outline: none;
+    color: #334155;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.officer-form-control:focus {
+    border-color: var(--of-primary);
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.08);
+}
+
+textarea.officer-form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.officer-form-control::placeholder {
+    color: #94a3b8;
+}
+
+/* ========================================
+   COMMON TABLE
+======================================== */
+
+.officer-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.officer-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.officer-table th {
+    padding: 13px 15px;
+    background: #f5f8f6;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.officer-table td {
+    padding: 15px;
+    border-bottom: 1px solid #edf1ee;
+    color: #475569;
+    font-size: 13px;
+}
+
+.officer-table tbody tr:hover {
+    background: #f8faf9;
+}
+
+/* ========================================
+   COMMON EMPTY STATE
+======================================== */
+
+.officer-empty-state {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.officer-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 17px;
+    background: var(--of-primary-light);
+    color: var(--of-primary);
+    border-radius: 50%;
+    font-size: 29px;
+}
+
+.officer-empty-state h3 {
+    margin: 0 0 8px;
+    color: var(--of-text);
+    font-size: 19px;
+}
+
+.officer-empty-state p {
+    margin: 0 0 20px;
+    color: var(--of-muted);
+    font-size: 13px;
+}
+
+/* ========================================
+   COMMON FOOTER
+======================================== */
+
+.officer-footer {
+    padding: 25px 15px;
+    color: #94a3b8;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* Keyboard Accessibility */
+
+.officer-body a:focus-visible,
+.officer-body button:focus-visible {
+    outline: 2px solid var(--of-primary);
+    outline-offset: 3px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1200px) {
+
+    .officer-content {
+        padding: 22px;
+    }
+
+    .officer-topbar {
+        padding: 14px 22px;
+    }
+
+    .officer-header-user-info {
+        display: none;
+    }
+
+    .officer-topbar-right {
+        gap: 12px;
+    }
+}
+
+/* Tablet and Mobile Sidebar */
+
+@media (max-width: 992px) {
+
+    .officer-sidebar {
+        transform: translateX(-100%);
+        visibility: hidden;
+    }
+
+    .officer-sidebar.open {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .officer-sidebar-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .officer-sidebar-close {
+        display: flex;
+    }
+
+    .officer-main {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .officer-menu-toggle {
+        display: flex;
+    }
+
+    .officer-body.officer-sidebar-open {
+        overflow: hidden;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .officer-content {
+        padding: 20px;
+    }
+
+    .officer-topbar {
+        padding: 12px 20px;
+    }
+
+    .officer-page-heading h1 {
+        font-size: 19px;
+    }
+
+    .officer-page-heading p {
+        font-size: 11px;
+    }
+
+    .officer-header-task-btn span {
+        display: none;
+    }
+
+    .officer-header-task-btn {
+        width: 39px;
+        padding: 10px;
+    }
+
+    .officer-section-heading h2 {
+        font-size: 23px;
+    }
+
+    .officer-card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .officer-content {
+        padding: 17px 13px;
+    }
+
+    .officer-topbar {
+        min-height: 65px;
+        padding: 10px 13px;
+        gap: 10px;
+    }
+
+    .officer-topbar-left,
+    .officer-topbar-right {
+        gap: 9px;
+    }
+
+    .officer-page-heading h1 {
+        font-size: 16px;
+    }
+
+    .officer-page-heading p {
+        display: none;
+    }
+
+    .officer-header-task-btn,
+    .officer-header-divider,
+    .officer-profile-arrow {
+        display: none;
+    }
+
+    .officer-menu-toggle {
+        width: 33px;
+        height: 33px;
+        min-width: 33px;
+        font-size: 15px;
+    }
+
+    .officer-notification-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 15px;
+    }
+
+    .officer-header-avatar {
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        font-size: 14px;
+    }
+
+    .officer-sidebar {
+        width: min(260px, 85vw);
+    }
+
+    .officer-section-heading h2 {
+        font-size: 21px;
+    }
+
+    .officer-section-heading p {
+        font-size: 12px;
+    }
+
+    .officer-card {
+        padding: 17px;
+    }
+
+    .officer-card-title {
+        font-size: 15px;
+    }
+
+    .officer-form-control {
+        font-size: 16px;
+    }
+
+    .officer-table th,
+    .officer-table td {
+        padding: 12px;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .officer-body *,
+    .officer-body *::before,
+    .officer-body *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}

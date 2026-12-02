@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="640"
+     height="480"
+     viewBox="0 0 640 480">
+
+    <defs>
+
+        <linearGradient id="sky"
+                        x1="0" y1="0"
+                        x2="0" y2="1">
+
+            <stop offset="0%" stop-color="#e0f2fe"/>
+
+            <stop offset="100%" stop-color="#f0fdf4"/>
+
+        </linearGradient>
+
+        <pattern id="windows"
+                 width="29"
+                 height="35"
+                 patternUnits="userSpaceOnUse">
+
+            <rect x="7"
+                  y="7"
+                  width="16"
+                  height="21"
+                  rx="2"
+                  fill="#e8f7f0"/>
+
+        </pattern>
+
+        <g id="tree">
+
+            <rect x="-4"
+                  y="0"
+                  width="8"
+                  height="65"
+                  rx="2"
+                  fill="#80664c"/>
+
+            <circle cx="0"
+                    cy="0"
+                    r="27"
+                    fill="#15803d"/>
+
+            <circle cx="-12"
+                    cy="-9"
+                    r="15"
+                    fill="#22a35a"/>
+
+        </g>
+
+        <clipPath id="cityFrame">
+
+            <rect width="640"
+                  height="480"
+                  rx="20"/>
+
+        </clipPath>
+
+    </defs>
+
+    <g clip-path="url(#cityFrame)">
+
+        <!-- Sky -->
+
+        <rect width="640"
+              height="480"
+              fill="url(#sky)"/>
+
+        <!-- Sun -->
+
+        <circle cx="535"
+                cy="76"
+                r="39"
+                fill="#fde68a"/>
+
+        <!-- Clouds -->
+
+        <g fill="#ffffff" opacity="0.9">
+
+            <ellipse cx="110" cy="78" rx="56" ry="16"/>
+
+            <circle cx="90" cy="65" r="24"/>
+
+            <circle cx="125" cy="60" r="30"/>
+
+            <ellipse cx="372" cy="53" rx="49" ry="13"/>
+
+            <circle cx="365" cy="42" r="21"/>
+
+        </g>
+
+        <!-- Green Hills -->
+
+        <path d="M0 280 Q110 165 230 280 T640 250 V480 H0Z"
+              fill="#bbdfc6"/>
+
+        <path d="M0 310 Q170 240 310 310 T640 300 V480 H0Z"
+              fill="#86c9a0"/>
+
+        <!-- Building 1 -->
+
+        <rect x="45" y="160"
+              width="95" height="205"
+              rx="5"
+              fill="#94b6a9"/>
+
+        <rect x="50" y="170"
+              width="85" height="185"
+              fill="url(#windows)"/>
+
+        <!-- Building 2 -->
+
+        <rect x="155" y="95"
+              width="115" height="270"
+              rx="5"
+              fill="#347f70"/>
+
+        <rect x="165" y="105"
+              width="95" height="250"
+              fill="url(#windows)"/>
+
+        <!-- Building 3 -->
+
+        <rect x="285" y="140"
+              width="95" height="225"
+              rx="5"
+              fill="#79a9a0"/>
+
+        <rect x="290" y="150"
+              width="85" height="205"
+              fill="url(#windows)"/>
+
+        <!-- Building 4 -->
+
+        <rect x="395" y="110"
+              width="100" height="255"
+              rx="5"
+              fill="#518f80"/>
+
+        <rect x="400" y="120"
+              width="90" height="235"
+              fill="url(#windows)"/>
+
+        <!-- Building 5 -->
+
+        <rect x="510" y="195"
+              width="90" height="170"
+              rx="5"
+              fill="#a5c6b5"/>
+
+        <rect x="515" y="205"
+              width="80" height="150"
+              fill="url(#windows)"/>
+
+        <!-- Footpath -->
+
+        <rect y="365"
+              width="640"
+              height="115"
+              fill="#c9d9d0"/>
+
+        <!-- Road -->
+
+        <rect y="395"
+              width="640"
+              height="85"
+              fill="#64748b"/>
+
+        <path d="M0 438 H640"
+              stroke="#ffffff"
+              stroke-width="4"
+              stroke-dasharray="32 22"/>
+
+        <!-- Trees -->
+
+        <use href="#tree" x="30" y="315"/>
+
+        <use href="#tree" x="145" y="315"/>
+
+        <use href="#tree" x="280" y="315"/>
+
+        <use href="#tree" x="390" y="315"/>
+
+        <use href="#tree" x="610" y="315"/>
+
+        <!-- White Car -->
+
+        <g transform="translate(420 404)">
+
+            <rect x="0" y="10"
+                  width="95" height="27"
+                  rx="7"
+                  fill="#f0fdf4"/>
+
+            <path d="M15 10 L30 -5 H65 L82 10Z"
+                  fill="#f0fdf4"/>
+
+            <path d="M28 8 L37 -1 H60 L70 8Z"
+                  fill="#8bb5bf"/>
+
+            <circle cx="19" cy="37"
+                    r="10"
+                    fill="#243247"/>
+
+            <circle cx="76" cy="37"
+                    r="10"
+                    fill="#243247"/>
+
+        </g>
+
+        <!-- Green Car -->
+
+        <g transform="translate(85 445)">
+
+            <rect width="85"
+                  height="25"
+                  rx="6"
+                  fill="#15803d"/>
+
+            <path d="M15 0 L25 -13 H58 L70 0Z"
+                  fill="#15803d"/>
+
+            <path d="M26 -2 L31 -9 H54 L60 -2Z"
+                  fill="#dcfce7"/>
+
+            <circle cx="18" cy="25"
+                    r="9"
+                    fill="#243247"/>
+
+            <circle cx="68" cy="25"
+                    r="9"
+                    fill="#243247"/>
+
+        </g>
+
+    </g>
+
+</svg>
